@@ -279,10 +279,11 @@ textarea {
 const CATEGORIES = ["전체", "항공·물류", "에이전트", "LLM·RAG", "영상·미디어", "디자인·3D", "도구·자동화", "교육·로드맵", "기타"];
 const USE_TAGS = ["유튜브 쇼츠", "롱폼 소재", "사내 AX", "항공·물류", "사이드 플젝", "보류"];
 
-let DATA = window.initialData || { weekly: [], daily: [], aviation: [], user_repos: [], summary: {}, last_sync_at: "" };
+let DATA = window.initialData || { weekly: [], daily: [], aviation: [], featured: [], user_repos: [], summary: {}, last_sync_at: "" };
 let activeTab = sessionStorage.getItem("gr_tab") || "weekly";
 let activeCat = sessionStorage.getItem("gr_cat") || "전체";
 let compact = sessionStorage.getItem("gr_compact") === "1";
+let chartRange = Number(sessionStorage.getItem("gr_range") || "14");
 let selectedName = sessionStorage.getItem("gr_sel") || "";
 let editUseTag = "";
 
@@ -309,21 +310,100 @@ function setCompact(val) {
   render();
 }
 
+function setChartRange(days) {
+  chartRange = days;
+  sessionStorage.setItem("gr_range", String(days));
+  render();
+}
+
 function sparkSVG(history, delta) {
-  if (!history || history.length < 2) {
+  if (!history || !history.length) {
     return `<span class="meta-line mono">금일 기준</span>`;
   }
-  const pts = history.map(h => h.stars);
-  const min = Math.min(...pts);
-  const max = Math.max(...pts);
+  const sliced = history.slice(-14);
+  if (sliced.length < 2) {
+    const d = Number(sliced[0].delta || delta || 0);
+    const barH = d > 0 ? 11 : 4;
+    return `<svg width="54" height="18" viewBox="0 0 54 18" title="수집 1일차"><line x1="2" y1="16" x2="52" y2="16" stroke="var(--border)" stroke-width="1"/><rect x="44" y="${16 - barH}" width="6" height="${barH}" rx="1" fill="${d > 0 ? "var(--delta)" : "var(--muted)"}"/></svg>`;
+  }
+  const pts = sliced.map(h => Number(h.delta || 0));
+  const min = Math.min(0, ...pts);
+  const max = Math.max(1, ...pts);
   const span = max - min || 1;
   const coords = pts.map((v, i) => {
-    const x = (i / (pts.length - 1)) * 52;
-    const y = 16 - ((v - min) / span) * 12;
+    const x = 2 + (i / (pts.length - 1)) * 50;
+    const y = 15 - ((v - min) / span) * 12;
     return `${x.toFixed(1)},${y.toFixed(1)}`;
   }).join(" ");
-  const color = delta > 0 ? "var(--delta)" : "var(--muted)";
+  const last = pts[pts.length - 1];
+  const prev = pts[pts.length - 2];
+  const color = last >= prev ? "var(--delta)" : "#d97706";
   return `<svg width="54" height="18" viewBox="0 0 54 18"><polyline fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="${coords}"/></svg>`;
+}
+
+function detailChartSVG(history) {
+  const sliced = (history || []).slice(-chartRange);
+  if (!sliced.length) {
+    return `<div class="meta-line" style="padding:12px;border:1px solid var(--border);border-radius:8px;margin:10px 0;">수집된 히스토리가 아직 없어.</div>`;
+  }
+  const deltas = sliced.map(h => Number(h.delta || 0));
+  const maxD = Math.max(1, ...deltas);
+  const minD = Math.min(0, ...deltas);
+  const span = maxD - minD || 1;
+  const avgD = Math.round(deltas.reduce((a, b) => a + b, 0) / deltas.length);
+  const peakIdx = deltas.indexOf(Math.max(...deltas));
+  const peakItem = sliced[peakIdx];
+  const W = 320, H = 96, padL = 6, padR = 6, padT = 10, padB = 18;
+  const plotW = W - padL - padR, plotH = H - padT - padB;
+  const barW = Math.max(4, Math.min(18, plotW / Math.max(sliced.length, 4) - 3));
+  const zeroY = padT + ((maxD - 0) / span) * plotH;
+
+  const bars = sliced.map((h, i) => {
+    const x = sliced.length === 1
+      ? padL + plotW / 2 - barW / 2
+      : padL + (i / (sliced.length - 1)) * (plotW - barW);
+    const val = Number(h.delta || 0);
+    const yVal = padT + ((maxD - val) / span) * plotH;
+    const yTop = Math.min(yVal, zeroY);
+    const hBar = Math.max(2, Math.abs(zeroY - yVal));
+    const fill = val > 0 ? "rgba(22,163,74,0.28)" : "rgba(156,163,175,0.35)";
+    return `<rect x="${x.toFixed(1)}" y="${yTop.toFixed(1)}" width="${barW.toFixed(1)}" height="${hBar.toFixed(1)}" rx="2" fill="${fill}"><title>${h.date}: ${val >= 0 ? "+" : ""}${val.toLocaleString("ko-KR")}★</title></rect>`;
+  }).join("");
+
+  let line = "";
+  if (sliced.length >= 2) {
+    const pts = sliced.map((h, i) => {
+      const x = padL + barW / 2 + (i / (sliced.length - 1)) * (plotW - barW);
+      const y = padT + ((maxD - Number(h.delta || 0)) / span) * plotH;
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    }).join(" ");
+    line = `<polyline fill="none" stroke="var(--delta)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" points="${pts}"/>`;
+  }
+
+  const firstDt = (sliced[0].date || "").slice(5);
+  const lastDt = (sliced[sliced.length - 1].date || "").slice(5);
+  return `
+    <div style="border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin:10px 0;background:var(--bg);">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:6px;">
+        <span class="d-label" style="margin:0;">📈 일별 스타 증감 (업 &amp; 다운)</span>
+        <div style="display:flex;gap:4px;">
+          ${[7, 14, 28].map(d => `<button class="chip ${chartRange === d ? "active" : ""}" style="padding:2px 7px;font-size:11px;" onclick="setChartRange(${d})">${d}일</button>`).join("")}
+        </div>
+      </div>
+      <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:96px;display:block;">
+        <line x1="${padL}" y1="${zeroY.toFixed(1)}" x2="${W - padR}" y2="${zeroY.toFixed(1)}" stroke="var(--border)" stroke-width="1"/>
+        ${bars}
+        ${line}
+        <text x="${padL}" y="${H - 4}" font-size="9" fill="var(--muted)">${escapeHtml(firstDt)}</text>
+        <text x="${W - padR}" y="${H - 4}" font-size="9" fill="var(--muted)" text-anchor="end">${escapeHtml(lastDt)}</text>
+      </svg>
+      <div class="meta-line mono" style="margin-top:4px;display:flex;justify-content:space-between;">
+        <span>기간 ${sliced.length}일 · 평균 ${avgD >= 0 ? "+" : ""}${avgD.toLocaleString("ko-KR")}/일</span>
+        <span>최고 ${escapeHtml((peakItem.date || "").slice(5))} (+${Number(peakItem.delta || 0).toLocaleString("ko-KR")})</span>
+      </div>
+      ${sliced.length < 3 ? `<div class="meta-line" style="margin-top:3px;">매일 07:10 KST 스냅샷이 누적되면 최근 몇 주 업&amp;다운이 촘촘하게 채워짐</div>` : ""}
+    </div>
+  `;
 }
 
 function renderKPI() {
@@ -383,10 +463,11 @@ function currentList() {
   if (activeTab === "weekly") return DATA.weekly || [];
   if (activeTab === "daily") return DATA.daily || [];
   if (activeTab === "aviation") return DATA.aviation || [];
+  if (activeTab === "featured") return DATA.featured || [];
   if (activeTab === "starred") {
     const uMap = Object.fromEntries((DATA.user_repos || []).map(r => [r.repo_name, r]));
     const merged = new Map();
-    [...(DATA.weekly || []), ...(DATA.daily || []), ...(DATA.aviation || [])].forEach(item => {
+    [...(DATA.weekly || []), ...(DATA.daily || []), ...(DATA.aviation || []), ...(DATA.featured || [])].forEach(item => {
       if (uMap[item.repo_name]?.starred && !merged.has(item.repo_name)) merged.set(item.repo_name, item);
     });
     (DATA.user_repos || []).forEach(u => {
@@ -431,7 +512,8 @@ function findRepoObj(name) {
   return currentList().find(r => r.repo_name === name)
     || (DATA.weekly || []).find(r => r.repo_name === name)
     || (DATA.daily || []).find(r => r.repo_name === name)
-    || (DATA.aviation || []).find(r => r.repo_name === name);
+    || (DATA.aviation || []).find(r => r.repo_name === name)
+    || (DATA.featured || []).find(r => r.repo_name === name);
 }
 
 function renderDetailHTML(r, isModal) {
@@ -451,6 +533,8 @@ function renderDetailHTML(r, isModal) {
       ${closeBtn}
     </div>
     <p class="d-desc">${escapeHtml(r.description || "설명 없음")}</p>
+
+    ${detailChartSVG(r.history)}
 
     <div class="d-label">우리 용도 구분</div>
     <div class="use-pills">
@@ -488,6 +572,7 @@ function render() {
   const tabs = [
     { id: "weekly", label: `주간 TOP (${(DATA.weekly || []).length})` },
     { id: "daily", label: `일간 트렌딩 (${(DATA.daily || []).length})` },
+    { id: "featured", label: `🔥 AI·빅테크 (${(DATA.featured || []).length})` },
     { id: "aviation", label: `✈️ 항공·물류 (${(DATA.aviation || []).length})` },
     { id: "starred", label: `찜 (${getStarredCount()})` },
     { id: "custom", label: `내 저장소 (${getCustomCount()})` },
@@ -742,6 +827,7 @@ render();
         weekly: feeds.weekly || [],
         daily: feeds.daily || [],
         aviation: feeds.aviation || [],
+        featured: feeds.featured || [],
         user_repos: localUserRepos.length ? localUserRepos : (feeds.starred || []),
         summary: exp.summary || {}
       };
