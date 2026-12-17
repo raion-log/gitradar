@@ -1,0 +1,27 @@
+name: Update GitRadar Snapshot
+
+on:
+  schedule:
+    - cron: '10 22 * * *' # 매일 07:10 KST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python scripts/generate_export.py
+      - name: Commit updated export.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/export.json
+          git diff --staged --quiet || git commit -m "chore(radar): daily snapshot $(date -u +%Y-%m-%d)"
+          git push
