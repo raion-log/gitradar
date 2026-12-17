@@ -279,11 +279,12 @@ textarea {
 const CATEGORIES = ["전체", "항공·물류", "에이전트", "LLM·RAG", "영상·미디어", "디자인·3D", "도구·자동화", "교육·로드맵", "기타"];
 const USE_TAGS = ["유튜브 쇼츠", "롱폼 소재", "사내 AX", "항공·물류", "사이드 플젝", "보류"];
 
-let DATA = window.initialData || { weekly: [], daily: [], aviation: [], featured: [], user_repos: [], summary: {}, last_sync_at: "" };
+let DATA = window.initialData || { weekly: [], daily: [], popular: [], aviation: [], featured: [], user_repos: [], summary: {}, last_sync_at: "" };
 let activeTab = sessionStorage.getItem("gr_tab") || "weekly";
 let activeCat = sessionStorage.getItem("gr_cat") || "전체";
 let compact = sessionStorage.getItem("gr_compact") === "1";
 let chartRange = Number(sessionStorage.getItem("gr_range") || "14");
+let chartMode = sessionStorage.getItem("gr_cmode") || "auto";
 let selectedName = sessionStorage.getItem("gr_sel") || "";
 let editUseTag = "";
 
@@ -316,19 +317,36 @@ function setChartRange(days) {
   render();
 }
 
-function sparkSVG(history, delta) {
-  if (!history || !history.length) {
+function setChartMode(m) {
+  chartMode = m;
+  sessionStorage.setItem("gr_cmode", m);
+  render();
+}
+
+function sparkSVG(r) {
+  const history = r.history || [];
+  const wCommits = r.weekly_commits || [];
+  const deltas = history.slice(-14).map(h => Number(h.delta || 0));
+  const hasStarVariance = deltas.length >= 2 && (Math.max(...deltas) !== Math.min(...deltas));
+
+  let pts = [];
+  let label = "";
+  if (hasStarVariance) {
+    pts = deltas;
+    label = "일별 스타 증감 추이";
+  } else if (wCommits.length >= 2) {
+    pts = wCommits.map(w => Number(w.commits || 0));
+    label = "최근 6주 주간 커밋 추이";
+  } else if (history.length) {
+    const d = Number(history[history.length - 1].delta || r.delta_stars || 0);
+    const barH = d > 0 ? 11 : 4;
+    return `<svg width="54" height="18" viewBox="0 0 54 18" title="수집 누적 중"><line x1="2" y1="16" x2="52" y2="16" stroke="var(--border)" stroke-width="1"/><rect x="44" y="${16 - barH}" width="6" height="${barH}" rx="1" fill="${d > 0 ? "var(--delta)" : "var(--muted)"}"/></svg>`;
+  } else {
     return `<span class="meta-line mono">금일 기준</span>`;
   }
-  const sliced = history.slice(-14);
-  if (sliced.length < 2) {
-    const d = Number(sliced[0].delta || delta || 0);
-    const barH = d > 0 ? 11 : 4;
-    return `<svg width="54" height="18" viewBox="0 0 54 18" title="수집 1일차"><line x1="2" y1="16" x2="52" y2="16" stroke="var(--border)" stroke-width="1"/><rect x="44" y="${16 - barH}" width="6" height="${barH}" rx="1" fill="${d > 0 ? "var(--delta)" : "var(--muted)"}"/></svg>`;
-  }
-  const pts = sliced.map(h => Number(h.delta || 0));
-  const min = Math.min(0, ...pts);
-  const max = Math.max(1, ...pts);
+
+  const min = Math.min(...pts);
+  const max = Math.max(...pts);
   const span = max - min || 1;
   const coords = pts.map((v, i) => {
     const x = 2 + (i / (pts.length - 1)) * 50;
@@ -338,70 +356,83 @@ function sparkSVG(history, delta) {
   const last = pts[pts.length - 1];
   const prev = pts[pts.length - 2];
   const color = last >= prev ? "var(--delta)" : "#d97706";
-  return `<svg width="54" height="18" viewBox="0 0 54 18"><polyline fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="${coords}"/></svg>`;
+  return `<svg width="54" height="18" viewBox="0 0 54 18" title="${label}"><polyline fill="none" stroke="${color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" points="${coords}"/></svg>`;
 }
 
-function detailChartSVG(history) {
-  const sliced = (history || []).slice(-chartRange);
-  if (!sliced.length) {
+function detailChartSVG(r) {
+  const history = r.history || [];
+  const wCommits = r.weekly_commits || [];
+  const starDeltas = history.slice(-chartRange).map(h => Number(h.delta || 0));
+  const hasStarVar = starDeltas.length >= 2 && (Math.max(...starDeltas) !== Math.min(...starDeltas));
+  let mode = chartMode;
+  if (mode === "auto") {
+    mode = hasStarVar ? "stars" : (wCommits.length >= 2 ? "commits" : "stars");
+  }
+
+  const isCommits = mode === "commits" && wCommits.length >= 2;
+  const series = isCommits
+    ? wCommits.map(w => ({ label: w.week, val: Number(w.commits || 0) }))
+    : history.slice(-chartRange).map(h => ({ label: (h.date || "").slice(5), val: Number(h.delta || 0) }));
+
+  if (!series.length) {
     return `<div class="meta-line" style="padding:12px;border:1px solid var(--border);border-radius:8px;margin:10px 0;">수집된 히스토리가 아직 없어.</div>`;
   }
-  const deltas = sliced.map(h => Number(h.delta || 0));
-  const maxD = Math.max(1, ...deltas);
-  const minD = Math.min(0, ...deltas);
+
+  const vals = series.map(s => s.val);
+  const maxD = Math.max(1, ...vals);
+  const minD = Math.min(0, ...vals);
   const span = maxD - minD || 1;
-  const avgD = Math.round(deltas.reduce((a, b) => a + b, 0) / deltas.length);
-  const peakIdx = deltas.indexOf(Math.max(...deltas));
-  const peakItem = sliced[peakIdx];
-  const W = 320, H = 96, padL = 6, padR = 6, padT = 10, padB = 18;
+  const avgD = Math.round(vals.reduce((a, b) => a + b, 0) / vals.length);
+  const peakIdx = vals.indexOf(Math.max(...vals));
+  const peakItem = series[peakIdx];
+  const W = 320, H = 98, padL = 6, padR = 6, padT = 10, padB = 18;
   const plotW = W - padL - padR, plotH = H - padT - padB;
-  const barW = Math.max(4, Math.min(18, plotW / Math.max(sliced.length, 4) - 3));
+  const barW = Math.max(4, Math.min(18, plotW / Math.max(series.length, 4) - 3));
   const zeroY = padT + ((maxD - 0) / span) * plotH;
 
-  const bars = sliced.map((h, i) => {
-    const x = sliced.length === 1
+  const bars = series.map((s, i) => {
+    const x = series.length === 1
       ? padL + plotW / 2 - barW / 2
-      : padL + (i / (sliced.length - 1)) * (plotW - barW);
-    const val = Number(h.delta || 0);
-    const yVal = padT + ((maxD - val) / span) * plotH;
+      : padL + (i / (series.length - 1)) * (plotW - barW);
+    const yVal = padT + ((maxD - s.val) / span) * plotH;
     const yTop = Math.min(yVal, zeroY);
     const hBar = Math.max(2, Math.abs(zeroY - yVal));
-    const fill = val > 0 ? "rgba(22,163,74,0.28)" : "rgba(156,163,175,0.35)";
-    return `<rect x="${x.toFixed(1)}" y="${yTop.toFixed(1)}" width="${barW.toFixed(1)}" height="${hBar.toFixed(1)}" rx="2" fill="${fill}"><title>${h.date}: ${val >= 0 ? "+" : ""}${val.toLocaleString("ko-KR")}★</title></rect>`;
+    const fill = isCommits ? "rgba(17,24,39,0.16)" : (s.val > 0 ? "rgba(22,163,74,0.28)" : "rgba(156,163,175,0.35)");
+    return `<rect x="${x.toFixed(1)}" y="${yTop.toFixed(1)}" width="${barW.toFixed(1)}" height="${hBar.toFixed(1)}" rx="2" fill="${fill}"><title>${s.label}: ${s.val.toLocaleString("ko-KR")}</title></rect>`;
   }).join("");
 
   let line = "";
-  if (sliced.length >= 2) {
-    const pts = sliced.map((h, i) => {
-      const x = padL + barW / 2 + (i / (sliced.length - 1)) * (plotW - barW);
-      const y = padT + ((maxD - Number(h.delta || 0)) / span) * plotH;
+  if (series.length >= 2) {
+    const pts = series.map((s, i) => {
+      const x = padL + barW / 2 + (i / (series.length - 1)) * (plotW - barW);
+      const y = padT + ((maxD - s.val) / span) * plotH;
       return `${x.toFixed(1)},${y.toFixed(1)}`;
     }).join(" ");
-    line = `<polyline fill="none" stroke="var(--delta)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" points="${pts}"/>`;
+    const lineColor = isCommits ? "#111827" : "var(--delta)";
+    line = `<polyline fill="none" stroke="${lineColor}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" points="${pts}"/>`;
   }
 
-  const firstDt = (sliced[0].date || "").slice(5);
-  const lastDt = (sliced[sliced.length - 1].date || "").slice(5);
   return `
     <div style="border:1px solid var(--border);border-radius:8px;padding:10px 12px;margin:10px 0;background:var(--bg);">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:6px;">
-        <span class="d-label" style="margin:0;">📈 일별 스타 증감 (업 &amp; 다운)</span>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;gap:6px;flex-wrap:wrap;">
+        <span class="d-label" style="margin:0;">${isCommits ? "📊 최근 6주 활동 (업 &amp; 다운)" : "📈 일별 스타 증감 (업 &amp; 다운)"}</span>
         <div style="display:flex;gap:4px;">
-          ${[7, 14, 28].map(d => `<button class="chip ${chartRange === d ? "active" : ""}" style="padding:2px 7px;font-size:11px;" onclick="setChartRange(${d})">${d}일</button>`).join("")}
+          ${wCommits.length >= 2 ? `<button class="chip ${isCommits ? "active" : ""}" style="padding:2px 7px;font-size:11px;" onclick="setChartMode('commits')">6주 활동</button>` : ""}
+          <button class="chip ${!isCommits ? "active" : ""}" style="padding:2px 7px;font-size:11px;" onclick="setChartMode('stars')">일별 스타</button>
+          ${!isCommits ? [7, 14, 28].map(d => `<button class="chip ${chartRange === d ? "active" : ""}" style="padding:2px 6px;font-size:11px;" onclick="setChartRange(${d})">${d}일</button>`).join("") : ""}
         </div>
       </div>
-      <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:96px;display:block;">
+      <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:98px;display:block;">
         <line x1="${padL}" y1="${zeroY.toFixed(1)}" x2="${W - padR}" y2="${zeroY.toFixed(1)}" stroke="var(--border)" stroke-width="1"/>
         ${bars}
         ${line}
-        <text x="${padL}" y="${H - 4}" font-size="9" fill="var(--muted)">${escapeHtml(firstDt)}</text>
-        <text x="${W - padR}" y="${H - 4}" font-size="9" fill="var(--muted)" text-anchor="end">${escapeHtml(lastDt)}</text>
+        <text x="${padL}" y="${H - 4}" font-size="9" fill="var(--muted)">${escapeHtml(series[0].label)}</text>
+        <text x="${W - padR}" y="${H - 4}" font-size="9" fill="var(--muted)" text-anchor="end">${escapeHtml(series[series.length - 1].label)}</text>
       </svg>
       <div class="meta-line mono" style="margin-top:4px;display:flex;justify-content:space-between;">
-        <span>기간 ${sliced.length}일 · 평균 ${avgD >= 0 ? "+" : ""}${avgD.toLocaleString("ko-KR")}/일</span>
-        <span>최고 ${escapeHtml((peakItem.date || "").slice(5))} (+${Number(peakItem.delta || 0).toLocaleString("ko-KR")})</span>
+        <span>${isCommits ? `6주 평균 ${avgD.toLocaleString("ko-KR")} 커밋/주` : `기간 ${series.length}일 · 평균 +${avgD.toLocaleString("ko-KR")}/일`}</span>
+        <span>최고 ${escapeHtml(peakItem.label)} (${peakItem.val.toLocaleString("ko-KR")}${isCommits ? "회" : "★"})</span>
       </div>
-      ${sliced.length < 3 ? `<div class="meta-line" style="margin-top:3px;">매일 07:10 KST 스냅샷이 누적되면 최근 몇 주 업&amp;다운이 촘촘하게 채워짐</div>` : ""}
     </div>
   `;
 }
@@ -462,12 +493,13 @@ function getCustomCount() {
 function currentList() {
   if (activeTab === "weekly") return DATA.weekly || [];
   if (activeTab === "daily") return DATA.daily || [];
+  if (activeTab === "popular") return DATA.popular || [];
   if (activeTab === "aviation") return DATA.aviation || [];
   if (activeTab === "featured") return DATA.featured || [];
   if (activeTab === "starred") {
     const uMap = Object.fromEntries((DATA.user_repos || []).map(r => [r.repo_name, r]));
     const merged = new Map();
-    [...(DATA.weekly || []), ...(DATA.daily || []), ...(DATA.aviation || []), ...(DATA.featured || [])].forEach(item => {
+    [...(DATA.weekly || []), ...(DATA.daily || []), ...(DATA.popular || []), ...(DATA.aviation || []), ...(DATA.featured || [])].forEach(item => {
       if (uMap[item.repo_name]?.starred && !merged.has(item.repo_name)) merged.set(item.repo_name, item);
     });
     (DATA.user_repos || []).forEach(u => {
@@ -512,6 +544,7 @@ function findRepoObj(name) {
   return currentList().find(r => r.repo_name === name)
     || (DATA.weekly || []).find(r => r.repo_name === name)
     || (DATA.daily || []).find(r => r.repo_name === name)
+    || (DATA.popular || []).find(r => r.repo_name === name)
     || (DATA.aviation || []).find(r => r.repo_name === name)
     || (DATA.featured || []).find(r => r.repo_name === name);
 }
@@ -534,7 +567,7 @@ function renderDetailHTML(r, isModal) {
     </div>
     <p class="d-desc">${escapeHtml(r.description || "설명 없음")}</p>
 
-    ${detailChartSVG(r.history)}
+    ${detailChartSVG(r)}
 
     <div class="d-label">우리 용도 구분</div>
     <div class="use-pills">
@@ -570,8 +603,9 @@ function render() {
   renderKPI();
 
   const tabs = [
-    { id: "weekly", label: `주간 TOP (${(DATA.weekly || []).length})` },
+    { id: "weekly", label: `주간 급상승 (${(DATA.weekly || []).length})` },
     { id: "daily", label: `일간 트렌딩 (${(DATA.daily || []).length})` },
+    { id: "popular", label: `🏆 분야별 TOP (${(DATA.popular || []).length})` },
     { id: "featured", label: `🔥 AI·빅테크 (${(DATA.featured || []).length})` },
     { id: "aviation", label: `✈️ 항공·물류 (${(DATA.aviation || []).length})` },
     { id: "starred", label: `찜 (${getStarredCount()})` },
@@ -623,12 +657,18 @@ function render() {
       const topCls = (typeof r.rank === "number" && r.rank <= 3) ? "top3" : "";
       const deltaTxt = r.delta_stars > 0 ? `+${Number(r.delta_stars).toLocaleString("ko-KR")}` : "0";
       const isSel = r.repo_name === selectedName;
+      const newBadge = r.is_new ? `<span class="meta-line mono" style="background:#dcfce7;color:#15803d;padding:1px 5px;border-radius:4px;font-weight:700;font-size:10px;">NEW</span>` : "";
+      const rc = Number(r.rank_change || 0);
+      const rcBadge = rc > 0
+        ? `<span class="meta-line mono" style="color:#16a34a;font-size:10px;">▲${rc}</span>`
+        : (rc < 0 ? `<span class="meta-line mono" style="color:#d97706;font-size:10px;">▼${Math.abs(rc)}</span>` : "");
       return `
         <div class="repo-row ${compact ? "compact" : ""} ${isSel ? "selected" : ""}" onclick='selectRepo(${JSON.stringify(r.repo_name)})'>
-          <div class="rank-num mono ${topCls}">${rankLabel}</div>
+          <div class="rank-num mono ${topCls}">${rankLabel} ${rcBadge}</div>
           <div class="repo-main">
             <div class="repo-title-row">
               <span class="repo-name">${escapeHtml(r.repo_name)}</span>
+              ${newBadge}
               <span class="meta-line">· ${escapeHtml(r.category || "기타")}</span>
               ${r.use_tag ? `<span class="meta-line" style="color:var(--text);font-weight:700;">· ${escapeHtml(r.use_tag)}</span>` : ""}
             </div>
@@ -639,7 +679,7 @@ function render() {
             </div>
           </div>
           <div class="repo-right">
-            ${compact ? "" : sparkSVG(r.history, r.delta_stars)}
+            ${compact ? "" : sparkSVG(r)}
             <div class="delta-pill mono">${deltaTxt}</div>
             <div class="stars-total mono">★ ${fmtNum(r.stars)} <button class="row-star ${r.starred ? "on" : ""}" onclick='event.stopPropagation(); toggleStar(${JSON.stringify(r.repo_name)})'>${r.starred ? "★" : "☆"}</button></div>
           </div>
@@ -826,6 +866,7 @@ render();
         last_sync_at: exp.generated_at || "",
         weekly: feeds.weekly || [],
         daily: feeds.daily || [],
+        popular: feeds.popular || [],
         aviation: feeds.aviation || [],
         featured: feeds.featured || [],
         user_repos: localUserRepos.length ? localUserRepos : (feeds.starred || []),
