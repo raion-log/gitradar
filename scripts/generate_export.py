@@ -6,13 +6,14 @@ import requests
 
 KST = timezone(timedelta(hours=9))
 EXPORT_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "api", "export.json")
+GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 
 CATEGORY_RULES = [
     ("항공·물류", ["aviation", "airline", "aircraft", "airport", "flight", "cargo", "freight", "logistics", "supply-chain", "ads-b", "opensky", "iata", "shipping", "uav", "drone"]),
-    ("에이전트", ["agent", "multi-agent", "autonomous", "mcp", "claude", "openclaw", "codex", "crew", "swarm", "workflow"]),
-    ("LLM·RAG", ["llm", "rag", "embedding", "vector", "llama", "qwen", "gemini", "openai", "gpt", "inference", "vllm", "fine-tun"]),
-    ("영상·미디어", ["video", "audio", "tts", "voice", "whisper", "speech", "image", "diffusion", "comfy", "sora", "media"]),
-    ("디자인·3D", ["ui", "design", "css", "tailwind", "figma", "3d", "three", "canvas", "diagram", "chart", "svg"]),
+    ("에이전트", ["agent", "multi-agent", "autonomous", "mcp", "claude", "openclaw", "codex", "crew", "swarm", "workflow", "orca"]),
+    ("LLM·RAG", ["llm", "rag", "embedding", "vector", "llama", "qwen", "gemini", "openai", "gpt", "inference", "vllm", "fine-tun", "brain"]),
+    ("영상·미디어", ["video", "audio", "tts", "voice", "whisper", "speech", "image", "diffusion", "comfy", "sora", "media", "hyperframes", "heygen"]),
+    ("디자인·3D", ["ui", "design", "css", "tailwind", "figma", "3d", "three", "canvas", "diagram", "chart", "svg", "astryx"]),
     ("도구·자동화", ["cli", "automation", "scraper", "crawl", "browser", "playwright", "terminal", "shell", "devtools", "proxy"]),
     ("교육·로드맵", ["awesome", "roadmap", "learn", "tutorial", "course", "guide", "book", "interview", "cheatsheet"]),
 ]
@@ -22,6 +23,23 @@ NSFW_KEYWORDS = [
     "adult-only", "sex-cam", "jav", "av-idol", "gambling", "casino",
     "keygen", "crack-tool", "pirate-bay", "色情", "成人", "av女优",
 ]
+
+FEATURED_REPOS = [
+    "stablyai/orca",
+    "heygen-com/hyperframes",
+    "meta/astryx",
+    "facebookresearch/universal-brain",
+    "facebookresearch/loopmap",
+]
+
+
+def gh_headers(extra=None):
+    h = {"Accept": "application/vnd.github+json", "User-Agent": "GitRadar-Actions/2.0"}
+    if GITHUB_TOKEN:
+        h["Authorization"] = f"Bearer {GITHUB_TOKEN}"
+    if extra:
+        h.update(extra)
+    return h
 
 
 def is_nsfw_repo(name, desc, topics):
@@ -40,8 +58,7 @@ def classify_repo(name, desc, topics):
 def fetch_github_search(query_str, per_page=25, force_cat=None):
     url = "https://api.github.com/search/repositories"
     params = {"q": query_str, "sort": "stars", "order": "desc", "per_page": per_page}
-    headers = {"Accept": "application/vnd.github+json", "User-Agent": "GitRadar-Actions/1.0"}
-    resp = requests.get(url, params=params, headers=headers, timeout=10)
+    resp = requests.get(url, params=params, headers=gh_headers(), timeout=12)
     resp.raise_for_status()
     results = []
     for idx, item in enumerate(resp.json().get("items", []), 1):
@@ -66,9 +83,32 @@ def fetch_github_search(query_str, per_page=25, force_cat=None):
     return results
 
 
-def fetch_github_trending(since="daily"):
-    url = f"https://github.com/trending?since={since}"
-    resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GitRadar/1.0)"}, timeout=10)
+def fetch_repo_detail(full_name):
+    resp = requests.get(f"https://api.github.com/repos/{full_name}", headers=gh_headers(), timeout=10)
+    if resp.status_code != 200:
+        return None
+    item = resp.json()
+    desc = item.get("description") or ""
+    topics = item.get("topics") or []
+    return {
+        "rank": 0,
+        "repo_name": item["full_name"],
+        "owner": item["owner"]["login"],
+        "description": desc,
+        "language": item.get("language") or "Unknown",
+        "stars": item.get("stargazers_count", 0),
+        "forks": item.get("forks_count", 0),
+        "delta_stars": 0,
+        "category": classify_repo(item["full_name"], desc, topics),
+        "url": item.get("html_url", f"https://github.com/{full_name}"),
+        "topics": topics[:5],
+    }
+
+
+def fetch_github_trending(since="daily", lang=""):
+    path = f"/{lang}" if lang else ""
+    url = f"https://github.com/trending{path}?since={since}"
+    resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GitRadar/2.0)"}, timeout=12)
     resp.raise_for_status()
     articles = re.findall(r'<article class="Box-row">(.*?)</article>', resp.text, re.S)
     results = []
@@ -82,7 +122,7 @@ def fetch_github_trending(since="daily"):
         if is_nsfw_repo(full_name, desc, []):
             continue
         m_lang = re.search(r'itemprop="programmingLanguage">(.*?)</span>', block, re.S)
-        lang = m_lang.group(1).strip() if m_lang else "Unknown"
+        lang_val = m_lang.group(1).strip() if m_lang else "Unknown"
         m_stars = re.search(r'href="/[^"]+/stargazers"[^>]*>.*?([0-9,]+)\s*</a>', block, re.S)
         stars = int(m_stars.group(1).replace(",", "")) if m_stars else 0
         m_delta = re.search(r'([0-9,]+)\s+stars\s+(?:today|this week)', block, re.S)
@@ -92,7 +132,7 @@ def fetch_github_trending(since="daily"):
             "repo_name": full_name,
             "owner": full_name.split("/")[0] if "/" in full_name else "",
             "description": desc,
-            "language": lang,
+            "language": lang_val,
             "stars": stars,
             "forks": 0,
             "delta_stars": delta,
@@ -101,6 +141,61 @@ def fetch_github_trending(since="daily"):
             "topics": [],
         })
     return results
+
+
+def merge_trending(since="weekly", limit=30):
+    seen = {}
+    for lang in ["", "typescript", "python"]:
+        try:
+            for item in fetch_github_trending(since, lang):
+                name = item["repo_name"]
+                if name not in seen or item["delta_stars"] > seen[name]["delta_stars"]:
+                    seen[name] = item
+        except Exception:
+            pass
+    merged = sorted(seen.values(), key=lambda x: (x["delta_stars"], x["stars"]), reverse=True)
+    for i, it in enumerate(merged[:limit], 1):
+        it["rank"] = i
+    return merged[:limit]
+
+
+def backfill_recent_star_history(full_name, stars_count, days=14):
+    """For repos <= 39,000 stars, fetch real daily star counts from last pages of stargazers API."""
+    if stars_count <= 0 or stars_count > 39000:
+        return []
+    per_page = 100
+    last_page = max(1, (stars_count + per_page - 1) // per_page)
+    start_page = max(1, last_page - 4)  # up to 500 most recent stars
+    daily_counts = {}
+    for p in range(start_page, last_page + 1):
+        try:
+            r = requests.get(
+                f"https://api.github.com/repos/{full_name}/stargazers",
+                params={"per_page": per_page, "page": p},
+                headers=gh_headers({"Accept": "application/vnd.github.star+json"}),
+                timeout=10,
+            )
+            if r.status_code != 200:
+                break
+            for row in r.json():
+                ts = row.get("starred_at")
+                if not ts:
+                    continue
+                dt = datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(KST).strftime("%Y-%m-%d")
+                daily_counts[dt] = daily_counts.get(dt, 0) + 1
+        except Exception:
+            break
+    if not daily_counts:
+        return []
+    today_dt = datetime.now(KST).date()
+    oldest_dt = min(daily_counts.keys())
+    hist = []
+    for offset in range(days - 1, -1, -1):
+        d_str = (today_dt - timedelta(days=offset)).strftime("%Y-%m-%d")
+        if d_str < oldest_dt:
+            continue
+        hist.append({"date": d_str, "stars": stars_count, "delta": daily_counts.get(d_str, 0)})
+    return hist[-days:]
 
 
 def main():
@@ -120,20 +215,12 @@ def main():
             prev_histories[key] = it.get("history", [])
             prev_stars[key] = it.get("stars", 0)
 
-    weekly = []
-    try:
-        weekly = fetch_github_trending("weekly")
-    except Exception:
-        pass
+    weekly = merge_trending("weekly", limit=30)
     if not weekly:
         since_w = (datetime.now(KST) - timedelta(days=7)).strftime("%Y-%m-%d")
         weekly = fetch_github_search(f"created:>{since_w} stars:>50", per_page=25)
 
-    daily = []
-    try:
-        daily = fetch_github_trending("daily")
-    except Exception:
-        pass
+    daily = merge_trending("daily", limit=25)
     if not daily:
         since_d = (datetime.now(KST) - timedelta(days=1)).strftime("%Y-%m-%d")
         daily = fetch_github_search(f"created:>{since_d} stars:>20", per_page=20)
@@ -145,15 +232,52 @@ def main():
         force_cat="항공·물류",
     )
 
+    featured = []
+    seen_feat = set()
+    weekly_map = {it["repo_name"]: it for it in weekly}
+    for idx, rname in enumerate(FEATURED_REPOS, 1):
+        item = weekly_map.get(rname)
+        if item:
+            item = dict(item)
+        else:
+            item = fetch_repo_detail(rname)
+        if item and item["repo_name"] not in seen_feat:
+            item["rank"] = idx
+            featured.append(item)
+            seen_feat.add(item["repo_name"])
+    try:
+        since_ft = (datetime.now(KST) - timedelta(days=14)).strftime("%Y-%m-%d")
+        extra = fetch_github_search(
+            f"(org:meta OR org:facebookresearch OR org:openai OR org:anthropics OR org:heygen-com) created:>{since_ft} stars:>100",
+            per_page=10,
+        )
+        for it in extra:
+            if it["repo_name"] not in seen_feat:
+                it["rank"] = len(featured) + 1
+                featured.append(it)
+                seen_feat.add(it["repo_name"])
+    except Exception:
+        pass
+
+    backfill_cache = {}
+    for target in featured[:6]:
+        if target["repo_name"] not in backfill_cache and target["stars"] <= 39000:
+            backfill_cache[target["repo_name"]] = backfill_recent_star_history(target["repo_name"], target["stars"], days=14)
+
     def enrich(feed_name, items):
         out = []
         for it in items:
             key = (feed_name, it["repo_name"])
-            hist = [h for h in prev_histories.get(key, []) if h.get("date") != today][-6:]
-            if feed_name == "aviation" and key in prev_stars:
-                it["delta_stars"] = it["stars"] - prev_stars[key]
-            hist.append({"date": today, "stars": it["stars"], "delta": it.get("delta_stars", 0)})
-            it["history"] = hist
+            hist = [h for h in prev_histories.get(key, []) if h.get("date") != today][-27:]
+            if len(hist) < 2 and it["repo_name"] in backfill_cache and backfill_cache[it["repo_name"]]:
+                hist = backfill_cache[it["repo_name"]]
+                if hist and it["delta_stars"] == 0:
+                    it["delta_stars"] = sum(h["delta"] for h in hist[-7:])
+            else:
+                if feed_name in ("aviation", "featured") and key in prev_stars and it["delta_stars"] == 0:
+                    it["delta_stars"] = it["stars"] - prev_stars[key]
+                hist.append({"date": today, "stars": it["stars"], "delta": it.get("delta_stars", 0)})
+            it["history"] = hist[-28:]
             it["starred"] = False
             it["use_tag"] = ""
             it["memo"] = ""
@@ -163,6 +287,7 @@ def main():
     w_out = enrich("weekly", weekly)
     d_out = enrich("daily", daily)
     a_out = enrich("aviation", aviation)
+    f_out = enrich("featured", featured)
 
     sorted_by_delta = sorted(w_out, key=lambda x: x["delta_stars"], reverse=True)
     payload = {
@@ -177,11 +302,13 @@ def main():
             "weekly_count": len(w_out),
             "daily_count": len(d_out),
             "aviation_count": len(a_out),
+            "featured_count": len(f_out),
         },
         "feeds": {
             "weekly": w_out,
             "daily": d_out,
             "aviation": a_out,
+            "featured": f_out,
             "starred": (prev.get("feeds") or {}).get("starred", []),
         },
     }
@@ -189,7 +316,7 @@ def main():
     os.makedirs(os.path.dirname(EXPORT_PATH), exist_ok=True)
     with open(EXPORT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Updated export.json at {now_str}: weekly={len(w_out)}, daily={len(d_out)}, aviation={len(a_out)}")
+    print(f"Updated export.json at {now_str}: weekly={len(w_out)}, daily={len(d_out)}, aviation={len(a_out)}, featured={len(f_out)}")
 
 
 if __name__ == "__main__":
