@@ -17,7 +17,10 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install requests
-      - run: python scripts/generate_export.py
+      - name: Generate export.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_export.py
       - name: Commit updated export.json
         run: |
           git config user.name "github-actions[bot]"
