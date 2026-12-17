@@ -34,7 +34,7 @@ FEATURED_REPOS = [
 
 
 def gh_headers(extra=None):
-    h = {"Accept": "application/vnd.github+json", "User-Agent": "GitRadar-Actions/2.0"}
+    h = {"Accept": "application/vnd.github+json", "User-Agent": "GitRadar-Actions/2.1"}
     if GITHUB_TOKEN:
         h["Authorization"] = f"Bearer {GITHUB_TOKEN}"
     if extra:
@@ -108,7 +108,7 @@ def fetch_repo_detail(full_name):
 def fetch_github_trending(since="daily", lang=""):
     path = f"/{lang}" if lang else ""
     url = f"https://github.com/trending{path}?since={since}"
-    resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GitRadar/2.0)"}, timeout=12)
+    resp = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GitRadar/2.1)"}, timeout=12)
     resp.raise_for_status()
     articles = re.findall(r'<article class="Box-row">(.*?)</article>', resp.text, re.S)
     results = []
@@ -145,7 +145,7 @@ def fetch_github_trending(since="daily", lang=""):
 
 def merge_trending(since="weekly", limit=30):
     seen = {}
-    for lang in ["", "typescript", "python"]:
+    for lang in ["", "typescript", "python", "rust", "go"]:
         try:
             for item in fetch_github_trending(since, lang):
                 name = item["repo_name"]
@@ -153,19 +153,43 @@ def merge_trending(since="weekly", limit=30):
                     seen[name] = item
         except Exception:
             pass
-    merged = sorted(seen.values(), key=lambda x: (x["delta_stars"], x["stars"]), reverse=True)
-    for i, it in enumerate(merged[:limit], 1):
+    merged = sorted(seen.values(), key=lambda x: (x["delta_stars"], x["stars"]), reverse=True)[:limit]
+    for i, it in enumerate(merged, 1):
         it["rank"] = i
-    return merged[:limit]
+    return merged
+
+
+def fetch_popular_hall_of_fame():
+    """Fetch top active repos globally & per major category so users never miss famous repos."""
+    since_active = (datetime.now(KST) - timedelta(days=90)).strftime("%Y-%m-%d")
+    queries = [
+        (f"stars:>80000 pushed:>{since_active}", 10, None),
+        (f"(agent OR mcp OR claude-code) stars:>15000 pushed:>{since_active}", 6, "에이전트"),
+        (f"(llm OR rag OR inference) stars:>20000 pushed:>{since_active}", 6, "LLM·RAG"),
+        (f"(video OR tts OR diffusion OR hyperframes) stars:>15000 pushed:>{since_active}", 6, "영상·미디어"),
+        (f"(design-system OR ui-components OR figma) stars:>20000 pushed:>{since_active}", 5, "디자인·3D"),
+    ]
+    seen = {}
+    for q, n, cat in queries:
+        try:
+            for it in fetch_github_search(q, per_page=n, force_cat=cat):
+                name = it["repo_name"]
+                if name not in seen:
+                    seen[name] = it
+        except Exception:
+            pass
+    out = sorted(seen.values(), key=lambda x: x["stars"], reverse=True)[:30]
+    for i, it in enumerate(out, 1):
+        it["rank"] = i
+    return out
 
 
 def backfill_recent_star_history(full_name, stars_count, days=14):
-    """For repos <= 39,000 stars, fetch real daily star counts from last pages of stargazers API."""
     if stars_count <= 0 or stars_count > 39000:
         return []
     per_page = 100
     last_page = max(1, (stars_count + per_page - 1) // per_page)
-    start_page = max(1, last_page - 4)  # up to 500 most recent stars
+    start_page = max(1, last_page - 4)
     daily_counts = {}
     for p in range(start_page, last_page + 1):
         try:
@@ -198,6 +222,29 @@ def backfill_recent_star_history(full_name, stars_count, days=14):
     return hist[-days:]
 
 
+def fetch_weekly_commits(full_name, weeks=6):
+    """Fetch recent N weeks of real commit activity (up & down) from GitHub stats API."""
+    url = f"https://api.github.com/repos/{full_name}/stats/commit_activity"
+    for attempt in range(2):
+        try:
+            r = requests.get(url, headers=gh_headers(), timeout=8)
+            if r.status_code == 200 and isinstance(r.json(), list):
+                data = r.json()[-weeks:]
+                out = []
+                for w in data:
+                    dt = datetime.fromtimestamp(w["week"], tz=KST).strftime("%m-%d")
+                    out.append({"week": dt, "commits": w.get("total", 0)})
+                return out
+            if r.status_code == 202 and attempt == 0:
+                import time
+                time.sleep(1.2)
+                continue
+            break
+        except Exception:
+            break
+    return []
+
+
 def main():
     today = datetime.now(KST).strftime("%Y-%m-%d")
     now_str = datetime.now(KST).strftime("%Y-%m-%d %H:%M")
@@ -209,11 +256,15 @@ def main():
 
     prev_histories = {}
     prev_stars = {}
+    prev_ranks = {}
+    prev_seen_global = set()
     for feed_name, items in (prev.get("feeds") or {}).items():
-        for it in items:
+        for idx, it in enumerate(items, 1):
             key = (feed_name, it["repo_name"])
             prev_histories[key] = it.get("history", [])
             prev_stars[key] = it.get("stars", 0)
+            prev_ranks[key] = it.get("rank") or idx
+            prev_seen_global.add(it["repo_name"])
 
     weekly = merge_trending("weekly", limit=30)
     if not weekly:
@@ -225,22 +276,23 @@ def main():
         since_d = (datetime.now(KST) - timedelta(days=1)).strftime("%Y-%m-%d")
         daily = fetch_github_search(f"created:>{since_d} stars:>20", per_page=20)
 
+    popular = fetch_popular_hall_of_fame()
+
     since_av = (datetime.now(KST) - timedelta(days=90)).strftime("%Y-%m-%d")
     aviation = fetch_github_search(
         f'(aviation OR "air cargo" OR "air freight" OR "flight tracking" OR logistics OR airline) pushed:>{since_av} stars:>80',
         per_page=20,
         force_cat="항공·물류",
     )
+    for i, it in enumerate(aviation, 1):
+        it["rank"] = i
 
     featured = []
     seen_feat = set()
     weekly_map = {it["repo_name"]: it for it in weekly}
     for idx, rname in enumerate(FEATURED_REPOS, 1):
         item = weekly_map.get(rname)
-        if item:
-            item = dict(item)
-        else:
-            item = fetch_repo_detail(rname)
+        item = dict(item) if item else fetch_repo_detail(rname)
         if item and item["repo_name"] not in seen_feat:
             item["rank"] = idx
             featured.append(item)
@@ -260,21 +312,34 @@ def main():
         pass
 
     backfill_cache = {}
+    commit_cache = {}
+    priority_repos = list(dict.fromkeys([it["repo_name"] for it in (featured + weekly[:15] + popular[:15] + aviation[:10])]))
+    for rname in priority_repos:
+        if rname not in commit_cache:
+            commit_cache[rname] = fetch_weekly_commits(rname, weeks=6)
+
     for target in featured[:6]:
         if target["repo_name"] not in backfill_cache and target["stars"] <= 39000:
             backfill_cache[target["repo_name"]] = backfill_recent_star_history(target["repo_name"], target["stars"], days=14)
 
     def enrich(feed_name, items):
         out = []
-        for it in items:
+        for idx, it in enumerate(items, 1):
+            it["rank"] = idx
             key = (feed_name, it["repo_name"])
+            had_prev = key in prev_ranks
+            it["is_new"] = (len(prev_seen_global) > 0) and (not had_prev)
+            it["rank_change"] = (prev_ranks[key] - idx) if had_prev else 0
+            if commit_cache.get(it["repo_name"]):
+                it["weekly_commits"] = commit_cache[it["repo_name"]]
+
             hist = [h for h in prev_histories.get(key, []) if h.get("date") != today][-27:]
             if len(hist) < 2 and it["repo_name"] in backfill_cache and backfill_cache[it["repo_name"]]:
                 hist = backfill_cache[it["repo_name"]]
                 if hist and it["delta_stars"] == 0:
                     it["delta_stars"] = sum(h["delta"] for h in hist[-7:])
             else:
-                if feed_name in ("aviation", "featured") and key in prev_stars and it["delta_stars"] == 0:
+                if feed_name in ("aviation", "featured", "popular") and key in prev_stars and it["delta_stars"] == 0:
                     it["delta_stars"] = it["stars"] - prev_stars[key]
                 hist.append({"date": today, "stars": it["stars"], "delta": it.get("delta_stars", 0)})
             it["history"] = hist[-28:]
@@ -286,6 +351,7 @@ def main():
 
     w_out = enrich("weekly", weekly)
     d_out = enrich("daily", daily)
+    p_out = enrich("popular", popular)
     a_out = enrich("aviation", aviation)
     f_out = enrich("featured", featured)
 
@@ -297,16 +363,18 @@ def main():
         "summary": {
             "top1": sorted_by_delta[0] if len(sorted_by_delta) > 0 else None,
             "top2": sorted_by_delta[1] if len(sorted_by_delta) > 1 else None,
-            "champ": max(w_out, key=lambda x: x["stars"]) if w_out else None,
+            "champ": max(p_out or w_out, key=lambda x: x["stars"]) if (p_out or w_out) else None,
             "total_delta": sum(x["delta_stars"] for x in w_out),
             "weekly_count": len(w_out),
             "daily_count": len(d_out),
+            "popular_count": len(p_out),
             "aviation_count": len(a_out),
             "featured_count": len(f_out),
         },
         "feeds": {
             "weekly": w_out,
             "daily": d_out,
+            "popular": p_out,
             "aviation": a_out,
             "featured": f_out,
             "starred": (prev.get("feeds") or {}).get("starred", []),
@@ -316,7 +384,7 @@ def main():
     os.makedirs(os.path.dirname(EXPORT_PATH), exist_ok=True)
     with open(EXPORT_PATH, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2)
-    print(f"Updated export.json at {now_str}: weekly={len(w_out)}, daily={len(d_out)}, aviation={len(a_out)}, featured={len(f_out)}")
+    print(f"Updated export.json at {now_str}: weekly={len(w_out)}, daily={len(d_out)}, popular={len(p_out)}, aviation={len(a_out)}, featured={len(f_out)}")
 
 
 if __name__ == "__main__":
