@@ -1,1412 +1,20 @@
 {
-  "feeds": {
-    "aviation": [
-      {
-        "category": "항공·물류",
-        "delta_stars": 2,
-        "description": "Modular logistics and supply chain operating system (LSOS)",
-        "forks": 1328,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 5164
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 2,
-            "stars": 5166
-          }
-        ],
-        "language": "JavaScript",
-        "memo": "",
-        "owner": "fleetbase",
-        "rank": 1,
-        "repo_name": "fleetbase/fleetbase",
-        "starred": false,
-        "stars": 5166,
-        "topics": [
-          "driver-app",
-          "fleet-management",
-          "freight-management",
-          "infrastructure",
-          "inventory-management"
-        ],
-        "url": "https://github.com/fleetbase/fleetbase",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start this project . You can share your vacant warehouse space, use it for those in need, and generate income",
-        "forks": 1187,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 4497
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 4497
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "GreaterWMS",
-        "rank": 2,
-        "repo_name": "GreaterWMS/GreaterWMS",
-        "starred": false,
-        "stars": 4497,
-        "topics": [
-          "inventory",
-          "inventory-management",
-          "inventory-management-system",
-          "scm",
-          "warehouse-management"
-        ],
-        "url": "https://github.com/GreaterWMS/GreaterWMS",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.",
-        "forks": 161,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 2339
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 2339
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "LetsFG",
-        "rank": 3,
-        "repo_name": "LetsFG/LetsFG",
-        "starred": false,
-        "stars": 2339,
-        "topics": [
-          "ai",
-          "ai-agent",
-          "ai-agents",
-          "airline-api",
-          "booking"
-        ],
-        "url": "https://github.com/LetsFG/LetsFG",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Vehicle Routing Open-source Optimization Machine",
-        "forks": 468,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 1950
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 1950
-          }
-        ],
-        "language": "C++",
-        "memo": "",
-        "owner": "VROOM-Project",
-        "rank": 4,
-        "repo_name": "VROOM-Project/vroom",
-        "starred": false,
-        "stars": 1950,
-        "topics": [
-          "cvrp",
-          "delivery",
-          "logistics",
-          "optimization",
-          "pdptw"
-        ],
-        "url": "https://github.com/VROOM-Project/vroom",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co",
-        "forks": 470,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 1876
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 1876
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "ever-co",
-        "rank": 5,
-        "repo_name": "ever-co/demand",
-        "starred": false,
-        "stars": 1876,
-        "topics": [
-          "commerce",
-          "commerce-platform",
-          "driver-app",
-          "e-commerce",
-          "ecommerce"
-        ],
-        "url": "https://github.com/ever-co/demand",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 1,
-        "description": "A modern, open-source personal flight tracking system",
-        "forks": 118,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 1768
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1,
-            "stars": 1769
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "johanohly",
-        "rank": 6,
-        "repo_name": "johanohly/AirTrail",
-        "starred": false,
-        "stars": 1769,
-        "topics": [],
-        "url": "https://github.com/johanohly/AirTrail",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Website for storing flight information, rendering paths on a zoomable world map and calculating statistics, with plenty of free airline, airport and route data.",
-        "forks": 462,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 1688
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 1688
-          }
-        ],
-        "language": "PHP",
-        "memo": "",
-        "owner": "jpatokal",
-        "rank": 7,
-        "repo_name": "jpatokal/openflights",
-        "starred": false,
-        "stars": 1688,
-        "topics": [],
-        "url": "https://github.com/jpatokal/openflights",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 2,
-        "description": "Enatega is a fully customizable and scalable delivery management system that supports multiple business models and service verticals. It allows you to launch and manage your own ordering and logistics platform for food, groceries, home services, courier delivery, and much more, visit the Enatega product page: 🚀🛒📦🌐 ",
-        "forks": 627,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 1445
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 2,
-            "stars": 1447
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "enatega",
-        "rank": 8,
-        "repo_name": "enatega/food-delivery-multivendor",
-        "starred": false,
-        "stars": 1447,
-        "topics": [
-          "delivery-application",
-          "enatega",
-          "food-delivery",
-          "food-delivery-application",
-          "food-ordering"
-        ],
-        "url": "https://github.com/enatega/food-delivery-multivendor",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": ":airplane:  Multi-functional, compatible DIY general aviation proximity awareness system",
-        "forks": 268,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 1048
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 1048
-          }
-        ],
-        "language": "C",
-        "memo": "",
-        "owner": "lyusupov",
-        "rank": 9,
-        "repo_name": "lyusupov/SoftRF",
-        "starred": false,
-        "stars": 1048,
-        "topics": [
-          "ads-b",
-          "aprs",
-          "aviation",
-          "esp32",
-          "flarm"
-        ],
-        "url": "https://github.com/lyusupov/SoftRF",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Open-source, state-of-the-art vehicle routing problem solver in an easy-to-use Python package.",
-        "forks": 169,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 753
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 753
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "PyVRP",
-        "rank": 10,
-        "repo_name": "PyVRP/PyVRP",
-        "starred": false,
-        "stars": 753,
-        "topics": [
-          "cpp",
-          "logistics",
-          "multi-depot",
-          "operations-research",
-          "optimization"
-        ],
-        "url": "https://github.com/PyVRP/PyVRP",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation",
-        "forks": 78,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 645
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 645
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "asdfghj1237890",
-        "rank": 11,
-        "repo_name": "asdfghj1237890/mini-macau",
-        "starred": false,
-        "stars": 645,
-        "topics": [
-          "3d-visualization",
-          "aviation",
-          "bus",
-          "ferry",
-          "i18n"
-        ],
-        "url": "https://github.com/asdfghj1237890/mini-macau",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Logistics & marketplace platform. Only for worker-owned business.",
-        "forks": 146,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 607
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 607
-          }
-        ],
-        "language": "PHP",
-        "memo": "",
-        "owner": "coopcycle",
-        "rank": 12,
-        "repo_name": "coopcycle/coopcycle-web",
-        "starred": false,
-        "stars": 607,
-        "topics": [
-          "apiplatform",
-          "coop",
-          "delivery",
-          "delivery-app",
-          "foodtech"
-        ],
-        "url": "https://github.com/coopcycle/coopcycle-web",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Odoo Warehouse Management Addons",
-        "forks": 878,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 424
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 424
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "OCA",
-        "rank": 13,
-        "repo_name": "OCA/stock-logistics-warehouse",
-        "starred": false,
-        "stars": 424,
-        "topics": [
-          "erp",
-          "hacktoberfest",
-          "odoo",
-          "python"
-        ],
-        "url": "https://github.com/OCA/stock-logistics-warehouse",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "📻 LocalRadio is \"Radio for Cord-Cutters\" – a Software-Defined Radio (SDR) app for your Mac and mobile devices.  With an inexpensive RTL-SDR USB device, LocalRadio provides a casual, home-based radio listening experience for your favorite local frequencies - FM broadcasts/free music/news/sports/weather/public safety & aviation scanner/etc.",
-        "forks": 33,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 413
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 413
-          }
-        ],
-        "language": "Objective-C",
-        "memo": "",
-        "owner": "dsward2",
-        "rank": 14,
-        "repo_name": "dsward2/LocalRadio",
-        "starred": false,
-        "stars": 413,
-        "topics": [
-          "arkansas",
-          "audio",
-          "aviation",
-          "cordcutter",
-          "fm-broadcasts"
-        ],
-        "url": "https://github.com/dsward2/LocalRadio",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Personal flight tracker and viewer",
-        "forks": 25,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 356
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 356
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "pbogre",
-        "rank": 15,
-        "repo_name": "pbogre/jetlog",
-        "starred": false,
-        "stars": 356,
-        "topics": [
-          "aviation",
-          "flights",
-          "logging",
-          "self-hosted",
-          "tracking"
-        ],
-        "url": "https://github.com/pbogre/jetlog",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Stratux is an open-source, DIY avionics system offering affordable ADS-B and flight data, enhancing situational awareness for general aviation pilots.",
-        "forks": 134,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 338
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 338
-          }
-        ],
-        "language": "Go",
-        "memo": "",
-        "owner": "stratux",
-        "rank": 16,
-        "repo_name": "stratux/stratux",
-        "starred": false,
-        "stars": 338,
-        "topics": [],
-        "url": "https://github.com/stratux/stratux",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Odoo Stock, Workflow and Organization",
-        "forks": 843,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 307
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 307
-          }
-        ],
-        "language": "HTML",
-        "memo": "",
-        "owner": "OCA",
-        "rank": 17,
-        "repo_name": "OCA/stock-logistics-workflow",
-        "starred": false,
-        "stars": 307,
-        "topics": [
-          "erp",
-          "hacktoberfest",
-          "odoo",
-          "python"
-        ],
-        "url": "https://github.com/OCA/stock-logistics-workflow",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 1,
-        "description": "public api for aircraft, airlines, & flightroutes",
-        "forks": 13,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 286
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1,
-            "stars": 287
-          }
-        ],
-        "language": "Rust",
-        "memo": "",
-        "owner": "mrjackwills",
-        "rank": 18,
-        "repo_name": "mrjackwills/adsbdb",
-        "starred": false,
-        "stars": 287,
-        "topics": [
-          "adsbd",
-          "aircraft",
-          "async",
-          "axum",
-          "rust"
-        ],
-        "url": "https://github.com/mrjackwills/adsbdb",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 0,
-        "description": "Open-source MCP servers for Latin American commerce — Pix, NF-e, banking, fiscal, logistics, and messaging across Brazil, Mexico, Argentina, Colombia, Chile, and Peru. MIT, on npm.",
-        "forks": 53,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 280
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 0,
-            "stars": 280
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "codespar",
-        "rank": 19,
-        "repo_name": "codespar/mcp-dev-latam",
-        "starred": false,
-        "stars": 280,
-        "topics": [
-          "agentic-commerce",
-          "ai-agents",
-          "brazil",
-          "claude",
-          "fintech"
-        ],
-        "url": "https://github.com/codespar/mcp-dev-latam",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 1,
-        "description": "Stack Solver is an app for the optimisation of palletizing and shipping items.",
-        "forks": 6,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 0,
-            "stars": 263
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1,
-            "stars": 264
-          }
-        ],
-        "language": "C#",
-        "memo": "",
-        "owner": "VladM7",
-        "rank": 20,
-        "repo_name": "VladM7/Stack-Solver",
-        "starred": false,
-        "stars": 264,
-        "topics": [
-          "3d",
-          "algorithm",
-          "efficiency",
-          "logistics",
-          "palletizing"
-        ],
-        "url": "https://github.com/VladM7/Stack-Solver",
-        "use_tag": ""
-      }
-    ],
-    "daily": [
-      {
-        "category": "LLM·RAG",
-        "delta_stars": 1238,
-        "description": "OpenAI Plugins",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 1238,
-            "stars": 10813
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1238,
-            "stars": 11150
-          }
-        ],
-        "language": "JavaScript",
-        "memo": "",
-        "owner": "openai",
-        "rank": 1,
-        "repo_name": "openai/plugins",
-        "starred": false,
-        "stars": 11150,
-        "topics": [],
-        "url": "https://github.com/openai/plugins",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 1341,
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 1341,
-            "stars": 350398
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1341,
-            "stars": 350760
-          }
-        ],
-        "language": "Shell",
-        "memo": "",
-        "owner": "mattpocock",
-        "rank": 2,
-        "repo_name": "mattpocock/skills",
-        "starred": false,
-        "stars": 350760,
-        "topics": [],
-        "url": "https://github.com/mattpocock/skills",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 1270,
-        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 1270,
-            "stars": 72049
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1270,
-            "stars": 72411
-          }
-        ],
-        "language": "HTML",
-        "memo": "",
-        "owner": "shanraisshan",
-        "rank": 3,
-        "repo_name": "shanraisshan/claude-code-best-practice",
-        "starred": false,
-        "stars": 72411,
-        "topics": [],
-        "url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 242,
-        "description": "Skills for the Gemini API, SDK and model/agent interactions",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 242,
-            "stars": 5716
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 242,
-            "stars": 5900
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "google-gemini",
-        "rank": 4,
-        "repo_name": "google-gemini/gemini-skills",
-        "starred": false,
-        "stars": 5900,
-        "topics": [],
-        "url": "https://github.com/google-gemini/gemini-skills",
-        "use_tag": ""
-      },
-      {
-        "category": "도구·자동화",
-        "delta_stars": 669,
-        "description": "A fast, native Microsoft Teams chat client.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 669,
-            "stars": 2928
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 669,
-            "stars": 3033
-          }
-        ],
-        "language": "Rust",
-        "memo": "",
-        "owner": "danieldaeschle",
-        "rank": 5,
-        "repo_name": "danieldaeschle/rusty-teams",
-        "starred": false,
-        "stars": 3033,
-        "topics": [],
-        "url": "https://github.com/danieldaeschle/rusty-teams",
-        "use_tag": ""
-      },
-      {
-        "category": "기타",
-        "delta_stars": 388,
-        "description": "⚡️ Express inspired web framework written in Go",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 388,
-            "stars": 40871
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 388,
-            "stars": 40943
-          }
-        ],
-        "language": "Go",
-        "memo": "",
-        "owner": "gofiber",
-        "rank": 6,
-        "repo_name": "gofiber/fiber",
-        "starred": false,
-        "stars": 40943,
-        "topics": [],
-        "url": "https://github.com/gofiber/fiber",
-        "use_tag": ""
-      },
-      {
-        "category": "기타",
-        "delta_stars": 264,
-        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 264,
-            "stars": 65012
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 264,
-            "stars": 65255
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "commaai",
-        "rank": 7,
-        "repo_name": "commaai/openpilot",
-        "starred": false,
-        "stars": 65255,
-        "topics": [],
-        "url": "https://github.com/commaai/openpilot",
-        "use_tag": ""
-      },
-      {
-        "category": "기타",
-        "delta_stars": 366,
-        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 366,
-            "stars": 40693
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 366,
-            "stars": 40786
-          }
-        ],
-        "language": "Go",
-        "memo": "",
-        "owner": "aquasecurity",
-        "rank": 8,
-        "repo_name": "aquasecurity/trivy",
-        "starred": false,
-        "stars": 40786,
-        "topics": [],
-        "url": "https://github.com/aquasecurity/trivy",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 388,
-        "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 388,
-            "stars": 2063
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 388,
-            "stars": 2143
-          }
-        ],
-        "language": "C#",
-        "memo": "",
-        "owner": "Zaneris",
-        "rank": 9,
-        "repo_name": "Zaneris/passenger",
-        "starred": false,
-        "stars": 2143,
-        "topics": [],
-        "url": "https://github.com/Zaneris/passenger",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 1432,
-        "description": "Autonomous Hacking Agent for Red Team",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 1432,
-            "stars": 18700
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1432,
-            "stars": 19075
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "BitterSecurity",
-        "rank": 10,
-        "repo_name": "BitterSecurity/Decepticon",
-        "starred": false,
-        "stars": 19075,
-        "topics": [],
-        "url": "https://github.com/BitterSecurity/Decepticon",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 576,
-        "description": "An agentic skills framework &amp; software development methodology that works.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 576,
-            "stars": 339525
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 576,
-            "stars": 339743
-          }
-        ],
-        "language": "Shell",
-        "memo": "",
-        "owner": "obra",
-        "rank": 11,
-        "repo_name": "obra/superpowers",
-        "starred": false,
-        "stars": 339743,
-        "topics": [],
-        "url": "https://github.com/obra/superpowers",
-        "use_tag": ""
-      }
-    ],
-    "starred": [],
-    "weekly": [
-      {
-        "category": "에이전트",
-        "delta_stars": 7756,
-        "description": "Autonomous Hacking Agent for Red Team",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 7756,
-            "stars": 18700
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 7756,
-            "stars": 19075
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "BitterSecurity",
-        "rank": 1,
-        "repo_name": "BitterSecurity/Decepticon",
-        "starred": false,
-        "stars": 19075,
-        "topics": [],
-        "url": "https://github.com/BitterSecurity/Decepticon",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 6499,
-        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 6499,
-            "stars": 42010
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 6499,
-            "stars": 42111
-          }
-        ],
-        "language": "JavaScript",
-        "memo": "",
-        "owner": "mksglu",
-        "rank": 3,
-        "repo_name": "mksglu/context-mode",
-        "starred": false,
-        "stars": 42111,
-        "topics": [],
-        "url": "https://github.com/mksglu/context-mode",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 5035,
-        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 5035,
-            "stars": 25498
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 5035,
-            "stars": 25571
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "langbot-app",
-        "rank": 4,
-        "repo_name": "langbot-app/LangBot",
-        "starred": false,
-        "stars": 25571,
-        "topics": [],
-        "url": "https://github.com/langbot-app/LangBot",
-        "use_tag": ""
-      },
-      {
-        "category": "LLM·RAG",
-        "delta_stars": 6972,
-        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 6972,
-            "stars": 21549
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 6972,
-            "stars": 21723
-          }
-        ],
-        "language": "Rust",
-        "memo": "",
-        "owner": "magnitudedev",
-        "rank": 5,
-        "repo_name": "magnitudedev/magnitude",
-        "starred": false,
-        "stars": 21723,
-        "topics": [],
-        "url": "https://github.com/magnitudedev/magnitude",
-        "use_tag": ""
-      },
-      {
-        "category": "항공·물류",
-        "delta_stars": 3507,
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 3507,
-            "stars": 95348
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 3507,
-            "stars": 95398
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "koala73",
-        "rank": 6,
-        "repo_name": "koala73/worldmonitor",
-        "starred": false,
-        "stars": 95398,
-        "topics": [],
-        "url": "https://github.com/koala73/worldmonitor",
-        "use_tag": ""
-      },
-      {
-        "category": "LLM·RAG",
-        "delta_stars": 907,
-        "description": "OpenAI Plugins",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 907,
-            "stars": 10813
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 907,
-            "stars": 11150
-          }
-        ],
-        "language": "JavaScript",
-        "memo": "",
-        "owner": "openai",
-        "rank": 7,
-        "repo_name": "openai/plugins",
-        "starred": false,
-        "stars": 11150,
-        "topics": [],
-        "url": "https://github.com/openai/plugins",
-        "use_tag": ""
-      },
-      {
-        "category": "기타",
-        "delta_stars": 1071,
-        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 1071,
-            "stars": 3740
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1071,
-            "stars": 3758
-          }
-        ],
-        "language": "TypeScript",
-        "memo": "",
-        "owner": "MiniMax-AI",
-        "rank": 8,
-        "repo_name": "MiniMax-AI/minimax-code",
-        "starred": false,
-        "stars": 3758,
-        "topics": [],
-        "url": "https://github.com/MiniMax-AI/minimax-code",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 1082,
-        "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 1082,
-            "stars": 24078
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1082,
-            "stars": 24096
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "KKKKhazix",
-        "rank": 9,
-        "repo_name": "KKKKhazix/khazix-skills",
-        "starred": false,
-        "stars": 24096,
-        "topics": [],
-        "url": "https://github.com/KKKKhazix/khazix-skills",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 1319,
-        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 1319,
-            "stars": 72049
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 1319,
-            "stars": 72411
-          }
-        ],
-        "language": "HTML",
-        "memo": "",
-        "owner": "shanraisshan",
-        "rank": 10,
-        "repo_name": "shanraisshan/claude-code-best-practice",
-        "starred": false,
-        "stars": 72411,
-        "topics": [],
-        "url": "https://github.com/shanraisshan/claude-code-best-practice",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 4237,
-        "description": "The agent that grows with you",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 4237,
-            "stars": 273781
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 4237,
-            "stars": 273915
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "NousResearch",
-        "rank": 11,
-        "repo_name": "NousResearch/hermes-agent",
-        "starred": false,
-        "stars": 273915,
-        "topics": [],
-        "url": "https://github.com/NousResearch/hermes-agent",
-        "use_tag": ""
-      },
-      {
-        "category": "LLM·RAG",
-        "delta_stars": 2714,
-        "description": "Local inference engine optimized for NVIDIA Blackwell",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 2714,
-            "stars": 7894
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 2714,
-            "stars": 7995
-          }
-        ],
-        "language": "C++",
-        "memo": "",
-        "owner": "jesdga95",
-        "rank": 12,
-        "repo_name": "jesdga95/basalt",
-        "starred": false,
-        "stars": 7995,
-        "topics": [],
-        "url": "https://github.com/jesdga95/basalt",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 7890,
-        "description": "Hindsight: Agent Memory That Learns",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 7890,
-            "stars": 74379
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 7890,
-            "stars": 74510
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "hindsightai",
-        "rank": 13,
-        "repo_name": "hindsightai/hindsight",
-        "starred": false,
-        "stars": 74510,
-        "topics": [],
-        "url": "https://github.com/hindsightai/hindsight",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 483,
-        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 483,
-            "stars": 1742
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 483,
-            "stars": 1754
-          }
-        ],
-        "language": "Python",
-        "memo": "",
-        "owner": "forcedotcom",
-        "rank": 14,
-        "repo_name": "forcedotcom/sf-skills",
-        "starred": false,
-        "stars": 1754,
-        "topics": [],
-        "url": "https://github.com/forcedotcom/sf-skills",
-        "use_tag": ""
-      },
-      {
-        "category": "에이전트",
-        "delta_stars": 7014,
-        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-        "forks": 0,
-        "history": [
-          {
-            "date": "2026-12-17",
-            "delta": 7014,
-            "stars": 215154
-          },
-          {
-            "date": "2026-12-18",
-            "delta": 7014,
-            "stars": 215360
-          }
-        ],
-        "language": "JavaScript",
-        "memo": "",
-        "owner": "DietrichGebert",
-        "rank": 15,
-        "repo_name": "DietrichGebert/ponytail",
-        "starred": false,
-        "stars": 215360,
-        "topics": [],
-        "url": "https://github.com/DietrichGebert/ponytail",
-        "use_tag": ""
-      }
-    ]
-  },
-  "generated_at": "2026-12-18 07:03",
   "schema_version": "1.0",
   "source": "GitRadar",
+  "generated_at": "2026-12-18 08:25",
   "summary": {
-    "aviation_count": 20,
-    "champ": {
-      "category": "에이전트",
-      "delta_stars": 4237,
-      "description": "The agent that grows with you",
-      "forks": 0,
-      "history": [
-        {
-          "date": "2026-12-17",
-          "delta": 4237,
-          "stars": 273781
-        },
-        {
-          "date": "2026-12-18",
-          "delta": 4237,
-          "stars": 273915
-        }
-      ],
-      "language": "Python",
-      "memo": "",
-      "owner": "NousResearch",
-      "rank": 11,
-      "repo_name": "NousResearch/hermes-agent",
-      "starred": false,
-      "stars": 273915,
-      "topics": [],
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "use_tag": ""
-    },
-    "daily_count": 11,
     "top1": {
-      "category": "에이전트",
-      "delta_stars": 7890,
+      "rank": 13,
+      "repo_name": "hindsightai/hindsight",
+      "owner": "hindsightai",
       "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars": 74522,
       "forks": 0,
+      "delta_stars": 7890,
+      "category": "에이전트",
+      "url": "https://github.com/hindsightai/hindsight",
+      "topics": [],
       "history": [
         {
           "date": "2026-12-17",
@@ -1415,26 +23,26 @@
         },
         {
           "date": "2026-12-18",
-          "delta": 7890,
-          "stars": 74510
+          "stars": 74522,
+          "delta": 7890
         }
       ],
-      "language": "Python",
-      "memo": "",
-      "owner": "hindsightai",
-      "rank": 13,
-      "repo_name": "hindsightai/hindsight",
       "starred": false,
-      "stars": 74510,
-      "topics": [],
-      "url": "https://github.com/hindsightai/hindsight",
-      "use_tag": ""
+      "use_tag": "",
+      "memo": ""
     },
     "top2": {
-      "category": "에이전트",
-      "delta_stars": 7756,
+      "rank": 1,
+      "repo_name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
       "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 19122,
       "forks": 0,
+      "delta_stars": 7756,
+      "category": "에이전트",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "topics": [],
       "history": [
         {
           "date": "2026-12-17",
@@ -1443,22 +51,1414 @@
         },
         {
           "date": "2026-12-18",
-          "delta": 7756,
-          "stars": 19075
+          "stars": 19122,
+          "delta": 7756
         }
       ],
-      "language": "Python",
-      "memo": "",
-      "owner": "BitterSecurity",
-      "rank": 1,
-      "repo_name": "BitterSecurity/Decepticon",
       "starred": false,
-      "stars": 19075,
+      "use_tag": "",
+      "memo": ""
+    },
+    "champ": {
+      "rank": 11,
+      "repo_name": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 273927,
+      "forks": 0,
+      "delta_stars": 4237,
+      "category": "에이전트",
+      "url": "https://github.com/NousResearch/hermes-agent",
       "topics": [],
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "use_tag": ""
+      "history": [
+        {
+          "date": "2026-12-17",
+          "delta": 4237,
+          "stars": 273781
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 273927,
+          "delta": 4237
+        }
+      ],
+      "starred": false,
+      "use_tag": "",
+      "memo": ""
     },
     "total_delta": 56486,
-    "weekly_count": 14
+    "weekly_count": 14,
+    "daily_count": 11,
+    "aviation_count": 20
+  },
+  "feeds": {
+    "weekly": [
+      {
+        "rank": 1,
+        "repo_name": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 19122,
+        "forks": 0,
+        "delta_stars": 7756,
+        "category": "에이전트",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 7756,
+            "stars": 18700
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 19122,
+            "delta": 7756
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 3,
+        "repo_name": "mksglu/context-mode",
+        "owner": "mksglu",
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "stars": 42123,
+        "forks": 0,
+        "delta_stars": 6499,
+        "category": "에이전트",
+        "url": "https://github.com/mksglu/context-mode",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 6499,
+            "stars": 42010
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 42123,
+            "delta": 6499
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 4,
+        "repo_name": "langbot-app/LangBot",
+        "owner": "langbot-app",
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "stars": 25576,
+        "forks": 0,
+        "delta_stars": 5035,
+        "category": "에이전트",
+        "url": "https://github.com/langbot-app/LangBot",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 5035,
+            "stars": 25498
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 25576,
+            "delta": 5035
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 5,
+        "repo_name": "magnitudedev/magnitude",
+        "owner": "magnitudedev",
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
+        "stars": 21751,
+        "forks": 0,
+        "delta_stars": 6972,
+        "category": "LLM·RAG",
+        "url": "https://github.com/magnitudedev/magnitude",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 6972,
+            "stars": 21549
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 21751,
+            "delta": 6972
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 6,
+        "repo_name": "koala73/worldmonitor",
+        "owner": "koala73",
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "stars": 95407,
+        "forks": 0,
+        "delta_stars": 3507,
+        "category": "항공·물류",
+        "url": "https://github.com/koala73/worldmonitor",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 3507,
+            "stars": 95348
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 95407,
+            "delta": 3507
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 7,
+        "repo_name": "openai/plugins",
+        "owner": "openai",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": 11199,
+        "forks": 0,
+        "delta_stars": 907,
+        "category": "LLM·RAG",
+        "url": "https://github.com/openai/plugins",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 907,
+            "stars": 10813
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 11199,
+            "delta": 907
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 8,
+        "repo_name": "MiniMax-AI/minimax-code",
+        "owner": "MiniMax-AI",
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "language": "TypeScript",
+        "stars": 3762,
+        "forks": 0,
+        "delta_stars": 1071,
+        "category": "기타",
+        "url": "https://github.com/MiniMax-AI/minimax-code",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 1071,
+            "stars": 3740
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 3762,
+            "delta": 1071
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 9,
+        "repo_name": "KKKKhazix/khazix-skills",
+        "owner": "KKKKhazix",
+        "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+        "language": "Python",
+        "stars": 24099,
+        "forks": 0,
+        "delta_stars": 1082,
+        "category": "에이전트",
+        "url": "https://github.com/KKKKhazix/khazix-skills",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 1082,
+            "stars": 24078
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 24099,
+            "delta": 1082
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 10,
+        "repo_name": "shanraisshan/claude-code-best-practice",
+        "owner": "shanraisshan",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars": 72458,
+        "forks": 0,
+        "delta_stars": 1319,
+        "category": "에이전트",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 1319,
+            "stars": 72049
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 72458,
+            "delta": 1319
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 11,
+        "repo_name": "NousResearch/hermes-agent",
+        "owner": "NousResearch",
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "stars": 273927,
+        "forks": 0,
+        "delta_stars": 4237,
+        "category": "에이전트",
+        "url": "https://github.com/NousResearch/hermes-agent",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 4237,
+            "stars": 273781
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 273927,
+            "delta": 4237
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 12,
+        "repo_name": "jesdga95/basalt",
+        "owner": "jesdga95",
+        "description": "Local inference engine optimized for NVIDIA Blackwell",
+        "language": "C++",
+        "stars": 8010,
+        "forks": 0,
+        "delta_stars": 2714,
+        "category": "LLM·RAG",
+        "url": "https://github.com/jesdga95/basalt",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 2714,
+            "stars": 7894
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 8010,
+            "delta": 2714
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 13,
+        "repo_name": "hindsightai/hindsight",
+        "owner": "hindsightai",
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "stars": 74522,
+        "forks": 0,
+        "delta_stars": 7890,
+        "category": "에이전트",
+        "url": "https://github.com/hindsightai/hindsight",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 7890,
+            "stars": 74379
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 74522,
+            "delta": 7890
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 14,
+        "repo_name": "forcedotcom/sf-skills",
+        "owner": "forcedotcom",
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "stars": 1755,
+        "forks": 0,
+        "delta_stars": 483,
+        "category": "에이전트",
+        "url": "https://github.com/forcedotcom/sf-skills",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 483,
+            "stars": 1742
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 1755,
+            "delta": 483
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 15,
+        "repo_name": "DietrichGebert/ponytail",
+        "owner": "DietrichGebert",
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "stars": 215398,
+        "forks": 0,
+        "delta_stars": 7014,
+        "category": "에이전트",
+        "url": "https://github.com/DietrichGebert/ponytail",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 7014,
+            "stars": 215154
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 215398,
+            "delta": 7014
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      }
+    ],
+    "daily": [
+      {
+        "rank": 1,
+        "repo_name": "openai/plugins",
+        "owner": "openai",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars": 11199,
+        "forks": 0,
+        "delta_stars": 1238,
+        "category": "LLM·RAG",
+        "url": "https://github.com/openai/plugins",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 1238,
+            "stars": 10813
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 11199,
+            "delta": 1238
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 2,
+        "repo_name": "mattpocock/skills",
+        "owner": "mattpocock",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": 350806,
+        "forks": 0,
+        "delta_stars": 1341,
+        "category": "에이전트",
+        "url": "https://github.com/mattpocock/skills",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 1341,
+            "stars": 350398
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 350806,
+            "delta": 1341
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 3,
+        "repo_name": "shanraisshan/claude-code-best-practice",
+        "owner": "shanraisshan",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars": 72460,
+        "forks": 0,
+        "delta_stars": 1270,
+        "category": "에이전트",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 1270,
+            "stars": 72049
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 72460,
+            "delta": 1270
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 4,
+        "repo_name": "google-gemini/gemini-skills",
+        "owner": "google-gemini",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stars": 5926,
+        "forks": 0,
+        "delta_stars": 242,
+        "category": "에이전트",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 242,
+            "stars": 5716
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 5926,
+            "delta": 242
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 5,
+        "repo_name": "danieldaeschle/rusty-teams",
+        "owner": "danieldaeschle",
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "stars": 3045,
+        "forks": 0,
+        "delta_stars": 669,
+        "category": "도구·자동화",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 669,
+            "stars": 2928
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 3045,
+            "delta": 669
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 6,
+        "repo_name": "gofiber/fiber",
+        "owner": "gofiber",
+        "description": "⚡️ Express inspired web framework written in Go",
+        "language": "Go",
+        "stars": 40958,
+        "forks": 0,
+        "delta_stars": 388,
+        "category": "기타",
+        "url": "https://github.com/gofiber/fiber",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 388,
+            "stars": 40871
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 40958,
+            "delta": 388
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 7,
+        "repo_name": "commaai/openpilot",
+        "owner": "commaai",
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "language": "Python",
+        "stars": 65287,
+        "forks": 0,
+        "delta_stars": 264,
+        "category": "기타",
+        "url": "https://github.com/commaai/openpilot",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 264,
+            "stars": 65012
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 65287,
+            "delta": 264
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 8,
+        "repo_name": "aquasecurity/trivy",
+        "owner": "aquasecurity",
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "stars": 40796,
+        "forks": 0,
+        "delta_stars": 366,
+        "category": "기타",
+        "url": "https://github.com/aquasecurity/trivy",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 366,
+            "stars": 40693
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 40796,
+            "delta": 366
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 9,
+        "repo_name": "Zaneris/passenger",
+        "owner": "Zaneris",
+        "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+        "language": "C#",
+        "stars": 2148,
+        "forks": 0,
+        "delta_stars": 388,
+        "category": "에이전트",
+        "url": "https://github.com/Zaneris/passenger",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 388,
+            "stars": 2063
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 2148,
+            "delta": 388
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 10,
+        "repo_name": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 19122,
+        "forks": 0,
+        "delta_stars": 1432,
+        "category": "에이전트",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 1432,
+            "stars": 18700
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 19122,
+            "delta": 1432
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 11,
+        "repo_name": "obra/superpowers",
+        "owner": "obra",
+        "description": "An agentic skills framework &amp; software development methodology that works.",
+        "language": "Shell",
+        "stars": 339764,
+        "forks": 0,
+        "delta_stars": 576,
+        "category": "에이전트",
+        "url": "https://github.com/obra/superpowers",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 576,
+            "stars": 339525
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 339764,
+            "delta": 576
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      }
+    ],
+    "aviation": [
+      {
+        "rank": 1,
+        "repo_name": "fleetbase/fleetbase",
+        "owner": "fleetbase",
+        "description": "Modular logistics and supply chain operating system (LSOS)",
+        "language": "JavaScript",
+        "stars": 5166,
+        "forks": 1328,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/fleetbase/fleetbase",
+        "topics": [
+          "driver-app",
+          "fleet-management",
+          "freight-management",
+          "infrastructure",
+          "inventory-management"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 5164
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 5166,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 2,
+        "repo_name": "GreaterWMS/GreaterWMS",
+        "owner": "GreaterWMS",
+        "description": "This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start this project . You can share your vacant warehouse space, use it for those in need, and generate income",
+        "language": "Python",
+        "stars": 4497,
+        "forks": 1187,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/GreaterWMS/GreaterWMS",
+        "topics": [
+          "inventory",
+          "inventory-management",
+          "inventory-management-system",
+          "scm",
+          "warehouse-management"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 4497
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 4497,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 3,
+        "repo_name": "LetsFG/LetsFG",
+        "owner": "LetsFG",
+        "description": "LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.",
+        "language": "Python",
+        "stars": 2340,
+        "forks": 161,
+        "delta_stars": 1,
+        "category": "항공·물류",
+        "url": "https://github.com/LetsFG/LetsFG",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "airline-api",
+          "booking"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 2339
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 2340,
+            "delta": 1
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 4,
+        "repo_name": "VROOM-Project/vroom",
+        "owner": "VROOM-Project",
+        "description": "Vehicle Routing Open-source Optimization Machine",
+        "language": "C++",
+        "stars": 1950,
+        "forks": 468,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/VROOM-Project/vroom",
+        "topics": [
+          "cvrp",
+          "delivery",
+          "logistics",
+          "optimization",
+          "pdptw"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 1950
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 1950,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 5,
+        "repo_name": "ever-co/demand",
+        "owner": "ever-co",
+        "description": "Ever® Demand™ - Open Commerce Platform - https://everdemand.co",
+        "language": "TypeScript",
+        "stars": 1876,
+        "forks": 470,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/ever-co/demand",
+        "topics": [
+          "commerce",
+          "commerce-platform",
+          "driver-app",
+          "e-commerce",
+          "ecommerce"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 1876
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 1876,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 6,
+        "repo_name": "johanohly/AirTrail",
+        "owner": "johanohly",
+        "description": "A modern, open-source personal flight tracking system",
+        "language": "TypeScript",
+        "stars": 1769,
+        "forks": 118,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/johanohly/AirTrail",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 1768
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 1769,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 7,
+        "repo_name": "jpatokal/openflights",
+        "owner": "jpatokal",
+        "description": "Website for storing flight information, rendering paths on a zoomable world map and calculating statistics, with plenty of free airline, airport and route data.",
+        "language": "PHP",
+        "stars": 1688,
+        "forks": 462,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/jpatokal/openflights",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 1688
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 1688,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 8,
+        "repo_name": "enatega/food-delivery-multivendor",
+        "owner": "enatega",
+        "description": "Enatega is a fully customizable and scalable delivery management system that supports multiple business models and service verticals. It allows you to launch and manage your own ordering and logistics platform for food, groceries, home services, courier delivery, and much more, visit the Enatega product page: 🚀🛒📦🌐 ",
+        "language": "TypeScript",
+        "stars": 1447,
+        "forks": 627,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/enatega/food-delivery-multivendor",
+        "topics": [
+          "delivery-application",
+          "enatega",
+          "food-delivery",
+          "food-delivery-application",
+          "food-ordering"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 1445
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 1447,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 9,
+        "repo_name": "lyusupov/SoftRF",
+        "owner": "lyusupov",
+        "description": ":airplane:  Multi-functional, compatible DIY general aviation proximity awareness system",
+        "language": "C",
+        "stars": 1048,
+        "forks": 268,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/lyusupov/SoftRF",
+        "topics": [
+          "ads-b",
+          "aprs",
+          "aviation",
+          "esp32",
+          "flarm"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 1048
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 1048,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 10,
+        "repo_name": "PyVRP/PyVRP",
+        "owner": "PyVRP",
+        "description": "Open-source, state-of-the-art vehicle routing problem solver in an easy-to-use Python package.",
+        "language": "Python",
+        "stars": 753,
+        "forks": 169,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/PyVRP/PyVRP",
+        "topics": [
+          "cpp",
+          "logistics",
+          "multi-depot",
+          "operations-research",
+          "optimization"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 753
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 753,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 11,
+        "repo_name": "asdfghj1237890/mini-macau",
+        "owner": "asdfghj1237890",
+        "description": "Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation",
+        "language": "TypeScript",
+        "stars": 645,
+        "forks": 78,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/asdfghj1237890/mini-macau",
+        "topics": [
+          "3d-visualization",
+          "aviation",
+          "bus",
+          "ferry",
+          "i18n"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 645
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 645,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 12,
+        "repo_name": "coopcycle/coopcycle-web",
+        "owner": "coopcycle",
+        "description": "Logistics & marketplace platform. Only for worker-owned business.",
+        "language": "PHP",
+        "stars": 607,
+        "forks": 146,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/coopcycle/coopcycle-web",
+        "topics": [
+          "apiplatform",
+          "coop",
+          "delivery",
+          "delivery-app",
+          "foodtech"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 607
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 607,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 13,
+        "repo_name": "OCA/stock-logistics-warehouse",
+        "owner": "OCA",
+        "description": "Odoo Warehouse Management Addons",
+        "language": "Python",
+        "stars": 424,
+        "forks": 878,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/OCA/stock-logistics-warehouse",
+        "topics": [
+          "erp",
+          "hacktoberfest",
+          "odoo",
+          "python"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 424
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 424,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 14,
+        "repo_name": "dsward2/LocalRadio",
+        "owner": "dsward2",
+        "description": "📻 LocalRadio is \"Radio for Cord-Cutters\" – a Software-Defined Radio (SDR) app for your Mac and mobile devices.  With an inexpensive RTL-SDR USB device, LocalRadio provides a casual, home-based radio listening experience for your favorite local frequencies - FM broadcasts/free music/news/sports/weather/public safety & aviation scanner/etc.",
+        "language": "Objective-C",
+        "stars": 413,
+        "forks": 33,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/dsward2/LocalRadio",
+        "topics": [
+          "arkansas",
+          "audio",
+          "aviation",
+          "cordcutter",
+          "fm-broadcasts"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 413
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 413,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 15,
+        "repo_name": "pbogre/jetlog",
+        "owner": "pbogre",
+        "description": "Personal flight tracker and viewer",
+        "language": "TypeScript",
+        "stars": 356,
+        "forks": 25,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/pbogre/jetlog",
+        "topics": [
+          "aviation",
+          "flights",
+          "logging",
+          "self-hosted",
+          "tracking"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 356
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 356,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 16,
+        "repo_name": "stratux/stratux",
+        "owner": "stratux",
+        "description": "Stratux is an open-source, DIY avionics system offering affordable ADS-B and flight data, enhancing situational awareness for general aviation pilots.",
+        "language": "Go",
+        "stars": 338,
+        "forks": 134,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/stratux/stratux",
+        "topics": [],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 338
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 338,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 17,
+        "repo_name": "OCA/stock-logistics-workflow",
+        "owner": "OCA",
+        "description": "Odoo Stock, Workflow and Organization",
+        "language": "HTML",
+        "stars": 307,
+        "forks": 843,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/OCA/stock-logistics-workflow",
+        "topics": [
+          "erp",
+          "hacktoberfest",
+          "odoo",
+          "python"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 307
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 307,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 18,
+        "repo_name": "mrjackwills/adsbdb",
+        "owner": "mrjackwills",
+        "description": "public api for aircraft, airlines, & flightroutes",
+        "language": "Rust",
+        "stars": 287,
+        "forks": 13,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/mrjackwills/adsbdb",
+        "topics": [
+          "adsbd",
+          "aircraft",
+          "async",
+          "axum",
+          "rust"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 286
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 287,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 19,
+        "repo_name": "codespar/mcp-dev-latam",
+        "owner": "codespar",
+        "description": "Open-source MCP servers for Latin American commerce — Pix, NF-e, banking, fiscal, logistics, and messaging across Brazil, Mexico, Argentina, Colombia, Chile, and Peru. MIT, on npm.",
+        "language": "TypeScript",
+        "stars": 280,
+        "forks": 53,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/codespar/mcp-dev-latam",
+        "topics": [
+          "agentic-commerce",
+          "ai-agents",
+          "brazil",
+          "claude",
+          "fintech"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 280
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 280,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 20,
+        "repo_name": "VladM7/Stack-Solver",
+        "owner": "VladM7",
+        "description": "Stack Solver is an app for the optimisation of palletizing and shipping items.",
+        "language": "C#",
+        "stars": 264,
+        "forks": 6,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/VladM7/Stack-Solver",
+        "topics": [
+          "3d",
+          "algorithm",
+          "efficiency",
+          "logistics",
+          "palletizing"
+        ],
+        "history": [
+          {
+            "date": "2026-12-17",
+            "delta": 0,
+            "stars": 263
+          },
+          {
+            "date": "2026-12-18",
+            "stars": 264,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      }
+    ],
+    "starred": []
   }
 }
