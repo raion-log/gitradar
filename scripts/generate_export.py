@@ -12,9 +12,10 @@ CATEGORY_RULES = [
     ("항공·물류", ["aviation", "airline", "aircraft", "airport", "flight", "cargo", "freight", "logistics", "supply-chain", "ads-b", "opensky", "iata", "shipping", "uav", "drone"]),
     ("에이전트", ["agent", "multi-agent", "autonomous", "mcp", "claude", "openclaw", "codex", "crew", "swarm", "workflow", "orca"]),
     ("LLM·RAG", ["llm", "rag", "embedding", "vector", "llama", "qwen", "gemini", "openai", "gpt", "inference", "vllm", "fine-tun", "brain"]),
+    ("브라우저·자동화", ["browser", "playwright", "puppeteer", "selenium", "webdriver", "headless", "scraper", "scraping", "web-scraping", "crawler", "crawl", re.compile(r"(?<![a-z0-9])cdp(?![a-z0-9])")]),
     ("영상·미디어", ["video", "audio", "tts", "voice", "whisper", "speech", "image", "diffusion", "comfy", "sora", "media", "hyperframes", "heygen"]),
     ("디자인·3D", ["ui", "design", "css", "tailwind", "figma", "3d", "three", "canvas", "diagram", "chart", "svg", "astryx"]),
-    ("도구·자동화", ["cli", "automation", "scraper", "crawl", "browser", "playwright", "terminal", "shell", "devtools", "proxy"]),
+    ("도구·자동화", ["cli", "automation", "terminal", "shell", "devtools", "proxy"]),
     ("교육·로드맵", ["awesome", "roadmap", "learn", "tutorial", "course", "guide", "book", "interview", "cheatsheet"]),
 ]
 
@@ -50,8 +51,9 @@ def is_nsfw_repo(name, desc, topics):
 def classify_repo(name, desc, topics):
     text = f"{name} {desc} {' '.join(topics or [])}".lower()
     for cat, kws in CATEGORY_RULES:
-        if any(kw in text for kw in kws):
-            return cat
+        for kw in kws:
+            if (kw.search(text) if hasattr(kw, "search") else kw in text):
+                return cat
     return "기타"
 
 
@@ -164,10 +166,11 @@ def fetch_popular_hall_of_fame():
     since_active = (datetime.now(KST) - timedelta(days=90)).strftime("%Y-%m-%d")
     queries = [
         (f"stars:>80000 pushed:>{since_active}", 10, None),
-        (f"(agent OR mcp OR claude-code) stars:>15000 pushed:>{since_active}", 6, "에이전트"),
+        (f"(agent OR mcp OR claude-code) stars:>15000 pushed:>{since_active}", 12, "에이전트"),
         (f"(llm OR rag OR inference) stars:>20000 pushed:>{since_active}", 6, "LLM·RAG"),
         (f"(video OR tts OR diffusion OR hyperframes) stars:>15000 pushed:>{since_active}", 6, "영상·미디어"),
         (f"(design-system OR ui-components OR figma) stars:>20000 pushed:>{since_active}", 5, "디자인·3D"),
+        (f'(playwright OR "browser automation" OR "headless browser" OR cdp OR scraping OR selenium) stars:>15000 pushed:>{since_active}', 10, "브라우저·자동화"),
     ]
     seen = {}
     for q, n, cat in queries:
@@ -178,7 +181,9 @@ def fetch_popular_hall_of_fame():
                     seen[name] = it
         except Exception:
             pass
-    out = sorted(seen.values(), key=lambda x: x["stars"], reverse=True)[:30]
+    # Keep every bucket's own top-n instead of cutting to the 30 biggest repos overall,
+    # so smaller buckets (e.g. 브라우저·자동화, 15k~60k stars) actually surface.
+    out = sorted(seen.values(), key=lambda x: x["stars"], reverse=True)
     for i, it in enumerate(out, 1):
         it["rank"] = i
     return out
