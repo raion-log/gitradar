@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "GitRadar",
-  "generated_at": "2026-12-29 13:13",
+  "generated_at": "2026-12-30 11:40",
   "summary": {
     "top1": {
       "rank": 1,
@@ -9,9 +9,9 @@
       "owner": "stablyai",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 220666,
+      "stars": 223344,
       "forks": 0,
-      "delta_stars": 18464,
+      "delta_stars": 18635,
       "category": "에이전트",
       "url": "https://github.com/stablyai/orca",
       "topics": [],
@@ -40,7 +40,7 @@
         },
         {
           "week": "12-27",
-          "commits": 4611
+          "commits": 7206
         }
       ],
       "history": [
@@ -103,6 +103,11 @@
           "date": "2026-12-29",
           "stars": 220666,
           "delta": 18464
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 223344,
+          "delta": 18635
         }
       ],
       "starred": false,
@@ -115,9 +120,9 @@
       "owner": "Ray-lea",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 42160,
+      "stars": 43838,
       "forks": 0,
-      "delta_stars": 10904,
+      "delta_stars": 10896,
       "category": "디자인·3D",
       "url": "https://github.com/Ray-lea/Argus",
       "topics": [],
@@ -146,7 +151,7 @@
         },
         {
           "week": "12-27",
-          "commits": 56
+          "commits": 108
         }
       ],
       "history": [
@@ -209,6 +214,11 @@
           "date": "2026-12-29",
           "stars": 42160,
           "delta": 10904
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 43838,
+          "delta": 10896
         }
       ],
       "starred": false,
@@ -221,9 +231,9 @@
       "owner": "codecrafters-io",
       "description": "Master programming by recreating your favorite technologies from scratch.",
       "language": "Markdown",
-      "stars": 571856,
-      "forks": 53275,
-      "delta_stars": 304,
+      "stars": 572102,
+      "forks": 53301,
+      "delta_stars": 246,
       "category": "디자인·3D",
       "url": "https://github.com/codecrafters-io/build-your-own-x",
       "topics": [
@@ -258,7 +268,7 @@
         },
         {
           "week": "12-27",
-          "commits": 0
+          "commits": 1
         }
       ],
       "history": [
@@ -321,13 +331,18 @@
           "date": "2026-12-29",
           "stars": 571856,
           "delta": 304
+        },
+        {
+          "date": "2026-12-30",
+          "stars": 572102,
+          "delta": 246
         }
       ],
       "starred": false,
       "use_tag": "",
       "memo": ""
     },
-    "total_delta": 124269,
+    "total_delta": 131679,
     "weekly_count": 30,
     "daily_count": 25,
     "popular_count": 24,
@@ -342,9 +357,9 @@
         "owner": "stablyai",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 220666,
+        "stars": 223344,
         "forks": 0,
-        "delta_stars": 18464,
+        "delta_stars": 18635,
         "category": "에이전트",
         "url": "https://github.com/stablyai/orca",
         "topics": [],
@@ -373,7 +388,7 @@
           },
           {
             "week": "12-27",
-            "commits": 4611
+            "commits": 7206
           }
         ],
         "history": [
@@ -436,6 +451,11 @@
             "date": "2026-12-29",
             "stars": 220666,
             "delta": 18464
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 223344,
+            "delta": 18635
           }
         ],
         "starred": false,
@@ -448,9 +468,9 @@
         "owner": "Ray-lea",
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
-        "stars": 42160,
+        "stars": 43838,
         "forks": 0,
-        "delta_stars": 10904,
+        "delta_stars": 10896,
         "category": "디자인·3D",
         "url": "https://github.com/Ray-lea/Argus",
         "topics": [],
@@ -479,7 +499,7 @@
           },
           {
             "week": "12-27",
-            "commits": 56
+            "commits": 108
           }
         ],
         "history": [
@@ -542,6 +562,11 @@
             "date": "2026-12-29",
             "stars": 42160,
             "delta": 10904
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 43838,
+            "delta": 10896
           }
         ],
         "starred": false,
@@ -554,14 +579,14 @@
         "owner": "nextlevelbuilder",
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
-        "stars": 174980,
+        "stars": 175868,
         "forks": 0,
-        "delta_stars": 8272,
+        "delta_stars": 8920,
         "category": "디자인·3D",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
         "topics": [],
         "is_new": false,
-        "rank_change": 1,
+        "rank_change": 0,
         "weekly_commits": [
           {
             "week": "11-22",
@@ -608,6 +633,11 @@
             "date": "2026-12-29",
             "stars": 174980,
             "delta": 8272
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 175868,
+            "delta": 8920
           }
         ],
         "starred": false,
@@ -620,14 +650,14 @@
         "owner": "kalil0321",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "stars": 14812,
+        "stars": 15455,
         "forks": 0,
-        "delta_stars": 7825,
+        "delta_stars": 8120,
         "category": "에이전트",
         "url": "https://github.com/kalil0321/reverse-api-engineer",
         "topics": [],
         "is_new": false,
-        "rank_change": 1,
+        "rank_change": 0,
         "weekly_commits": [
           {
             "week": "11-22",
@@ -689,6 +719,11 @@
             "date": "2026-12-29",
             "stars": 14812,
             "delta": 7825
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 15455,
+            "delta": 8120
           }
         ],
         "starred": false,
@@ -697,18 +732,247 @@
       },
       {
         "rank": 5,
+        "repo_name": "Thysrael/Horizon",
+        "owner": "Thysrael",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars": 23898,
+        "forks": 0,
+        "delta_stars": 7285,
+        "category": "기타",
+        "url": "https://github.com/Thysrael/Horizon",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 1,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 13
+          },
+          {
+            "week": "11-29",
+            "commits": 13
+          },
+          {
+            "week": "12-06",
+            "commits": 5
+          },
+          {
+            "week": "12-13",
+            "commits": 23
+          },
+          {
+            "week": "12-20",
+            "commits": 94
+          },
+          {
+            "week": "12-27",
+            "commits": 89
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-27",
+            "stars": 19642,
+            "delta": 2691
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 21170,
+            "delta": 4365
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 22877,
+            "delta": 6163
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 23898,
+            "delta": 7285
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 6,
+        "repo_name": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 30541,
+        "forks": 0,
+        "delta_stars": 7201,
+        "category": "에이전트",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 1,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 0
+          },
+          {
+            "week": "11-29",
+            "commits": 12
+          },
+          {
+            "week": "12-06",
+            "commits": 54
+          },
+          {
+            "week": "12-13",
+            "commits": 202
+          },
+          {
+            "week": "12-20",
+            "commits": 347
+          },
+          {
+            "week": "12-27",
+            "commits": 226
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 28562,
+            "delta": 5795
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 30541,
+            "delta": 7201
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 7,
+        "repo_name": "NVIDIA/NOCA",
+        "owner": "NVIDIA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "language": "Python",
+        "stars": 14548,
+        "forks": 0,
+        "delta_stars": 7007,
+        "category": "에이전트",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 0
+          },
+          {
+            "week": "11-29",
+            "commits": 0
+          },
+          {
+            "week": "12-06",
+            "commits": 5
+          },
+          {
+            "week": "12-13",
+            "commits": 51
+          },
+          {
+            "week": "12-20",
+            "commits": 40
+          },
+          {
+            "week": "12-27",
+            "commits": 18
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 14548,
+            "delta": 7007
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 8,
+        "repo_name": "Panniantong/Agent-Reach",
+        "owner": "Panniantong",
+        "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "stars": 130403,
+        "forks": 0,
+        "delta_stars": 6938,
+        "category": "에이전트",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 0,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 4
+          },
+          {
+            "week": "11-29",
+            "commits": 2
+          },
+          {
+            "week": "12-06",
+            "commits": 3
+          },
+          {
+            "week": "12-13",
+            "commits": 0
+          },
+          {
+            "week": "12-20",
+            "commits": 15
+          },
+          {
+            "week": "12-27",
+            "commits": 2
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 128927,
+            "delta": 5726
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 130403,
+            "delta": 6938
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 9,
         "repo_name": "Leonxlnx/cinetic",
         "owner": "Leonxlnx",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars": 15303,
+        "stars": 15831,
         "forks": 0,
-        "delta_stars": 6968,
+        "delta_stars": 5743,
         "category": "에이전트",
         "url": "https://github.com/Leonxlnx/cinetic",
         "topics": [],
         "is_new": false,
-        "rank_change": -2,
+        "rank_change": -4,
         "weekly_commits": [
           {
             "week": "11-22",
@@ -790,6 +1054,11 @@
             "date": "2026-12-29",
             "stars": 15303,
             "delta": 6968
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 15831,
+            "delta": 5743
           }
         ],
         "starred": false,
@@ -797,60 +1066,60 @@
         "memo": ""
       },
       {
-        "rank": 6,
-        "repo_name": "Thysrael/Horizon",
-        "owner": "Thysrael",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "rank": 10,
+        "repo_name": "0x0funky/agent-sprite-forge",
+        "owner": "0x0funky",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 22877,
+        "stars": 13261,
         "forks": 0,
-        "delta_stars": 6163,
-        "category": "기타",
-        "url": "https://github.com/Thysrael/Horizon",
+        "delta_stars": 5225,
+        "category": "에이전트",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
         "topics": [],
         "is_new": false,
         "rank_change": 1,
         "weekly_commits": [
           {
             "week": "11-22",
-            "commits": 13
+            "commits": 0
           },
           {
             "week": "11-29",
-            "commits": 13
+            "commits": 14
           },
           {
             "week": "12-06",
-            "commits": 5
+            "commits": 14
           },
           {
             "week": "12-13",
-            "commits": 23
+            "commits": 0
           },
           {
             "week": "12-20",
-            "commits": 94
+            "commits": 13
           },
           {
             "week": "12-27",
-            "commits": 89
+            "commits": 35
           }
         ],
         "history": [
-          {
-            "date": "2026-12-27",
-            "stars": 19642,
-            "delta": 2691
-          },
           {
             "date": "2026-12-28",
-            "stars": 21170,
-            "delta": 4365
+            "stars": 9132,
+            "delta": 1780
           },
           {
             "date": "2026-12-29",
-            "stars": 22877,
-            "delta": 6163
+            "stars": 11214,
+            "delta": 3153
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 13261,
+            "delta": 5225
           }
         ],
         "starred": false,
@@ -858,90 +1127,39 @@
         "memo": ""
       },
       {
-        "rank": 7,
-        "repo_name": "BitterSecurity/Decepticon",
-        "owner": "BitterSecurity",
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "stars": 28562,
+        "rank": 11,
+        "repo_name": "thisnick/agent-wechat",
+        "owner": "thisnick",
+        "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+        "language": "Rust",
+        "stars": 5236,
         "forks": 0,
-        "delta_stars": 5795,
+        "delta_stars": 4352,
         "category": "에이전트",
-        "url": "https://github.com/BitterSecurity/Decepticon",
+        "url": "https://github.com/thisnick/agent-wechat",
         "topics": [],
-        "is_new": true,
-        "rank_change": 0,
+        "is_new": false,
+        "rank_change": 7,
         "weekly_commits": [
           {
             "week": "11-22",
-            "commits": 0
+            "commits": 128
           },
           {
             "week": "11-29",
-            "commits": 12
+            "commits": 278
           },
           {
             "week": "12-06",
-            "commits": 54
+            "commits": 506
           },
           {
             "week": "12-13",
-            "commits": 202
+            "commits": 176
           },
           {
             "week": "12-20",
-            "commits": 347
-          },
-          {
-            "week": "12-27",
-            "commits": 105
-          }
-        ],
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 28562,
-            "delta": 5795
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 8,
-        "repo_name": "Panniantong/Agent-Reach",
-        "owner": "Panniantong",
-        "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "language": "Python",
-        "stars": 128927,
-        "forks": 0,
-        "delta_stars": 5726,
-        "category": "에이전트",
-        "url": "https://github.com/Panniantong/Agent-Reach",
-        "topics": [],
-        "is_new": true,
-        "rank_change": 0,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 4
-          },
-          {
-            "week": "11-29",
-            "commits": 2
-          },
-          {
-            "week": "12-06",
-            "commits": 3
-          },
-          {
-            "week": "12-13",
-            "commits": 0
-          },
-          {
-            "week": "12-20",
-            "commits": 15
+            "commits": 515
           },
           {
             "week": "12-27",
@@ -950,9 +1168,19 @@
         ],
         "history": [
           {
+            "date": "2026-12-28",
+            "stars": 2456,
+            "delta": 1581
+          },
+          {
             "date": "2026-12-29",
-            "stars": 128927,
-            "delta": 5726
+            "stars": 4001,
+            "delta": 2478
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 5236,
+            "delta": 4352
           }
         ],
         "starred": false,
@@ -960,14 +1188,14 @@
         "memo": ""
       },
       {
-        "rank": 9,
+        "rank": 12,
         "repo_name": "google/GNM",
         "owner": "google",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
-        "stars": 11125,
+        "stars": 11413,
         "forks": 0,
-        "delta_stars": 5340,
+        "delta_stars": 3589,
         "category": "기타",
         "url": "https://github.com/google/GNM",
         "topics": [],
@@ -996,7 +1224,7 @@
           },
           {
             "week": "12-27",
-            "commits": 0
+            "commits": 1
           }
         ],
         "history": [
@@ -1019,6 +1247,11 @@
             "date": "2026-12-29",
             "stars": 11125,
             "delta": 5340
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 11413,
+            "delta": 3589
           }
         ],
         "starred": false,
@@ -1026,85 +1259,55 @@
         "memo": ""
       },
       {
-        "rank": 10,
-        "repo_name": "HKUDS/Vibe-Trading",
-        "owner": "HKUDS",
-        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "rank": 13,
+        "repo_name": "opendatalab/MinerU",
+        "owner": "opendatalab",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars": 44653,
+        "stars": 89085,
         "forks": 0,
-        "delta_stars": 3228,
+        "delta_stars": 3455,
         "category": "에이전트",
-        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "url": "https://github.com/opendatalab/MinerU",
         "topics": [],
         "is_new": false,
-        "rank_change": 0,
+        "rank_change": 3,
         "weekly_commits": [
           {
             "week": "11-22",
-            "commits": 218
+            "commits": 6
           },
           {
             "week": "11-29",
-            "commits": 82
+            "commits": 39
           },
           {
             "week": "12-06",
-            "commits": 191
+            "commits": 36
           },
           {
             "week": "12-13",
-            "commits": 141
+            "commits": 37
           },
           {
             "week": "12-20",
-            "commits": 73
+            "commits": 83
           },
           {
             "week": "12-27",
-            "commits": 8
+            "commits": 46
           }
         ],
         "history": [
           {
-            "date": "2026-12-22",
-            "stars": 41808,
-            "delta": 1452
-          },
-          {
-            "date": "2026-12-23",
-            "stars": 42476,
-            "delta": 2103
-          },
-          {
-            "date": "2026-12-24",
-            "stars": 43165,
-            "delta": 2785
-          },
-          {
-            "date": "2026-12-25",
-            "stars": 43458,
-            "delta": 3183
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 43743,
-            "delta": 3482
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 43979,
-            "delta": 3586
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 44322,
-            "delta": 3217
-          },
-          {
             "date": "2026-12-29",
-            "stars": 44653,
-            "delta": 3228
+            "stars": 88513,
+            "delta": 2587
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 89085,
+            "delta": 3455
           }
         ],
         "starred": false,
@@ -1112,75 +1315,19 @@
         "memo": ""
       },
       {
-        "rank": 11,
-        "repo_name": "0x0funky/agent-sprite-forge",
-        "owner": "0x0funky",
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "language": "Python",
-        "stars": 11214,
-        "forks": 0,
-        "delta_stars": 3153,
-        "category": "에이전트",
-        "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 11,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 0
-          },
-          {
-            "week": "11-29",
-            "commits": 14
-          },
-          {
-            "week": "12-06",
-            "commits": 14
-          },
-          {
-            "week": "12-13",
-            "commits": 0
-          },
-          {
-            "week": "12-20",
-            "commits": 13
-          },
-          {
-            "week": "12-27",
-            "commits": 11
-          }
-        ],
-        "history": [
-          {
-            "date": "2026-12-28",
-            "stars": 9132,
-            "delta": 1780
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 11214,
-            "delta": 3153
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 12,
+        "rank": 14,
         "repo_name": "hacksider/Deep-Live-Cam",
         "owner": "hacksider",
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
-        "stars": 103013,
+        "stars": 103264,
         "forks": 0,
-        "delta_stars": 2978,
+        "delta_stars": 2906,
         "category": "영상·미디어",
         "url": "https://github.com/hacksider/Deep-Live-Cam",
         "topics": [],
         "is_new": false,
-        "rank_change": 0,
+        "rank_change": -2,
         "weekly_commits": [
           {
             "week": "11-22",
@@ -1232,6 +1379,11 @@
             "date": "2026-12-29",
             "stars": 103013,
             "delta": 2978
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 103264,
+            "delta": 2906
           }
         ],
         "starred": false,
@@ -1239,45 +1391,175 @@
         "memo": ""
       },
       {
-        "rank": 13,
+        "rank": 15,
+        "repo_name": "HKUDS/Vibe-Trading",
+        "owner": "HKUDS",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "stars": 44873,
+        "forks": 0,
+        "delta_stars": 2686,
+        "category": "에이전트",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "topics": [],
+        "is_new": false,
+        "rank_change": -5,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 218
+          },
+          {
+            "week": "11-29",
+            "commits": 82
+          },
+          {
+            "week": "12-06",
+            "commits": 191
+          },
+          {
+            "week": "12-13",
+            "commits": 141
+          },
+          {
+            "week": "12-20",
+            "commits": 73
+          },
+          {
+            "week": "12-27",
+            "commits": 13
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-22",
+            "stars": 41808,
+            "delta": 1452
+          },
+          {
+            "date": "2026-12-23",
+            "stars": 42476,
+            "delta": 2103
+          },
+          {
+            "date": "2026-12-24",
+            "stars": 43165,
+            "delta": 2785
+          },
+          {
+            "date": "2026-12-25",
+            "stars": 43458,
+            "delta": 3183
+          },
+          {
+            "date": "2026-12-26",
+            "stars": 43743,
+            "delta": 3482
+          },
+          {
+            "date": "2026-12-27",
+            "stars": 43979,
+            "delta": 3586
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 44322,
+            "delta": 3217
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 44653,
+            "delta": 3228
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 44873,
+            "delta": 2686
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 16,
+        "repo_name": "sergebulaev/linkedin-skills",
+        "owner": "sergebulaev",
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "stars": 9427,
+        "forks": 0,
+        "delta_stars": 2594,
+        "category": "에이전트",
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 8,
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 9050,
+            "delta": 1953
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 9427,
+            "delta": 2594
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 17,
+        "repo_name": "alibaba/open-code-review",
+        "owner": "alibaba",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+        "language": "Go",
+        "stars": 62346,
+        "forks": 0,
+        "delta_stars": 2568,
+        "category": "에이전트",
+        "url": "https://github.com/alibaba/open-code-review",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-28",
+            "stars": 62150,
+            "delta": 2532
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 62281,
+            "delta": 2562
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 62346,
+            "delta": 2568
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 18,
         "repo_name": "fastrepl/anarlog",
         "owner": "fastrepl",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars": 15194,
+        "stars": 15363,
         "forks": 0,
-        "delta_stars": 2923,
+        "delta_stars": 2379,
         "category": "디자인·3D",
         "url": "https://github.com/fastrepl/anarlog",
         "topics": [],
         "is_new": false,
-        "rank_change": -4,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 57
-          },
-          {
-            "week": "11-29",
-            "commits": 153
-          },
-          {
-            "week": "12-06",
-            "commits": 234
-          },
-          {
-            "week": "12-13",
-            "commits": 349
-          },
-          {
-            "week": "12-20",
-            "commits": 248
-          },
-          {
-            "week": "12-27",
-            "commits": 167
-          }
-        ],
+        "rank_change": -5,
         "history": [
           {
             "date": "2026-12-21",
@@ -1323,6 +1605,11 @@
             "date": "2026-12-29",
             "stars": 15194,
             "delta": 2923
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 15363,
+            "delta": 2379
           }
         ],
         "starred": false,
@@ -1330,45 +1617,169 @@
         "memo": ""
       },
       {
-        "rank": 14,
+        "rank": 19,
+        "repo_name": "earendil-works/pi",
+        "owner": "earendil-works",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "language": "TypeScript",
+        "stars": 130533,
+        "forks": 0,
+        "delta_stars": 2224,
+        "category": "에이전트",
+        "url": "https://github.com/earendil-works/pi",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 1,
+        "history": [
+          {
+            "date": "2026-12-25",
+            "stars": 129433,
+            "delta": 1825
+          },
+          {
+            "date": "2026-12-26",
+            "stars": 129698,
+            "delta": 2118
+          },
+          {
+            "date": "2026-12-27",
+            "stars": 129842,
+            "delta": 2179
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 130022,
+            "delta": 2225
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 130315,
+            "delta": 2323
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 130533,
+            "delta": 2224
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 20,
+        "repo_name": "anhao/ai-pose-gallery-zh",
+        "owner": "anhao",
+        "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+        "language": "TypeScript",
+        "stars": 13084,
+        "forks": 0,
+        "delta_stars": 2195,
+        "category": "LLM·RAG",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 5,
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 12790,
+            "delta": 1791
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 13084,
+            "delta": 2195
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 21,
+        "repo_name": "google/or-tools",
+        "owner": "google",
+        "description": "Google's Operations Research tools:",
+        "language": "C++",
+        "stars": 16907,
+        "forks": 0,
+        "delta_stars": 2132,
+        "category": "기타",
+        "url": "https://github.com/google/or-tools",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 16907,
+            "delta": 2132
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 22,
+        "repo_name": "Ikaleio/dubias",
+        "owner": "Ikaleio",
+        "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
+        "language": "TypeScript",
+        "stars": 8712,
+        "forks": 0,
+        "delta_stars": 2001,
+        "category": "도구·자동화",
+        "url": "https://github.com/Ikaleio/dubias",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 1,
+        "history": [
+          {
+            "date": "2026-12-26",
+            "stars": 7617,
+            "delta": 2773
+          },
+          {
+            "date": "2026-12-27",
+            "stars": 7856,
+            "delta": 2842
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 8088,
+            "delta": 2769
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 8478,
+            "delta": 2263
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 8712,
+            "delta": 2001
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 23,
         "repo_name": "openhackai/OpenHack",
         "owner": "openhackai",
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
-        "stars": 6507,
+        "stars": 6623,
         "forks": 0,
-        "delta_stars": 2828,
+        "delta_stars": 1899,
         "category": "기타",
         "url": "https://github.com/openhackai/OpenHack",
         "topics": [],
         "is_new": false,
-        "rank_change": -6,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 15
-          },
-          {
-            "week": "11-29",
-            "commits": 2
-          },
-          {
-            "week": "12-06",
-            "commits": 0
-          },
-          {
-            "week": "12-13",
-            "commits": 7
-          },
-          {
-            "week": "12-20",
-            "commits": 48
-          },
-          {
-            "week": "12-27",
-            "commits": 14
-          }
-        ],
+        "rank_change": -9,
         "history": [
           {
             "date": "2026-12-28",
@@ -1379,6 +1790,11 @@
             "date": "2026-12-29",
             "stars": 6507,
             "delta": 2828
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 6623,
+            "delta": 1899
           }
         ],
         "starred": false,
@@ -1386,180 +1802,19 @@
         "memo": ""
       },
       {
-        "rank": 15,
-        "repo_name": "ruvnet/RuView",
-        "owner": "ruvnet",
-        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-        "language": "Rust",
-        "stars": 110734,
-        "forks": 0,
-        "delta_stars": 2819,
-        "category": "영상·미디어",
-        "url": "https://github.com/ruvnet/RuView",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 0,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 5
-          },
-          {
-            "week": "11-29",
-            "commits": 5
-          },
-          {
-            "week": "12-06",
-            "commits": 0
-          },
-          {
-            "week": "12-13",
-            "commits": 0
-          },
-          {
-            "week": "12-20",
-            "commits": 1
-          },
-          {
-            "week": "12-27",
-            "commits": 0
-          }
-        ],
-        "history": [
-          {
-            "date": "2026-12-24",
-            "stars": 110097,
-            "delta": 2572
-          },
-          {
-            "date": "2026-12-25",
-            "stars": 110383,
-            "delta": 2829
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 110462,
-            "delta": 2869
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 110517,
-            "delta": 2857
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 110605,
-            "delta": 2856
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 110734,
-            "delta": 2819
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 16,
-        "repo_name": "opendatalab/MinerU",
-        "owner": "opendatalab",
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "stars": 88513,
-        "forks": 0,
-        "delta_stars": 2587,
-        "category": "에이전트",
-        "url": "https://github.com/opendatalab/MinerU",
-        "topics": [],
-        "is_new": true,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 88513,
-            "delta": 2587
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 17,
-        "repo_name": "alibaba/open-code-review",
-        "owner": "alibaba",
-        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
-        "language": "Go",
-        "stars": 62281,
-        "forks": 0,
-        "delta_stars": 2562,
-        "category": "에이전트",
-        "url": "https://github.com/alibaba/open-code-review",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-28",
-            "stars": 62150,
-            "delta": 2532
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 62281,
-            "delta": 2562
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 18,
-        "repo_name": "thisnick/agent-wechat",
-        "owner": "thisnick",
-        "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-        "language": "Rust",
-        "stars": 4001,
-        "forks": 0,
-        "delta_stars": 2478,
-        "category": "에이전트",
-        "url": "https://github.com/thisnick/agent-wechat",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 6,
-        "history": [
-          {
-            "date": "2026-12-28",
-            "stars": 2456,
-            "delta": 1581
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 4001,
-            "delta": 2478
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 19,
+        "rank": 24,
         "repo_name": "sickn33/agentic-awesome-skills",
         "owner": "sickn33",
-        "description": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "description": "4,039+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
-        "stars": 55795,
+        "stars": 55920,
         "forks": 0,
-        "delta_stars": 2473,
+        "delta_stars": 1800,
         "category": "에이전트",
         "url": "https://github.com/sickn33/agentic-awesome-skills",
         "topics": [],
         "is_new": false,
-        "rank_change": -6,
+        "rank_change": -5,
         "history": [
           {
             "date": "2026-12-22",
@@ -1600,236 +1855,11 @@
             "date": "2026-12-29",
             "stars": 55795,
             "delta": 2473
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 20,
-        "repo_name": "earendil-works/pi",
-        "owner": "earendil-works",
-        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "language": "TypeScript",
-        "stars": 130315,
-        "forks": 0,
-        "delta_stars": 2323,
-        "category": "에이전트",
-        "url": "https://github.com/earendil-works/pi",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -1,
-        "history": [
-          {
-            "date": "2026-12-25",
-            "stars": 129433,
-            "delta": 1825
           },
           {
-            "date": "2026-12-26",
-            "stars": 129698,
-            "delta": 2118
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 129842,
-            "delta": 2179
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 130022,
-            "delta": 2225
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 130315,
-            "delta": 2323
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 21,
-        "repo_name": "NVIDIA/garak",
-        "owner": "NVIDIA",
-        "description": "the LLM vulnerability scanner",
-        "language": "Python",
-        "stars": 13662,
-        "forks": 0,
-        "delta_stars": 2314,
-        "category": "LLM·RAG",
-        "url": "https://github.com/NVIDIA/garak",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -7,
-        "history": [
-          {
-            "date": "2026-12-23",
-            "stars": 12555,
-            "delta": 1924
-          },
-          {
-            "date": "2026-12-24",
-            "stars": 12921,
-            "delta": 2364
-          },
-          {
-            "date": "2026-12-25",
-            "stars": 13024,
-            "delta": 2487
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 13252,
-            "delta": 2675
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 13367,
-            "delta": 2811
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 13504,
-            "delta": 2921
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 13662,
-            "delta": 2314
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 22,
-        "repo_name": "google-research/harness2",
-        "owner": "google-research",
-        "description": "",
-        "language": "Python",
-        "stars": 33937,
-        "forks": 0,
-        "delta_stars": 2301,
-        "category": "기타",
-        "url": "https://github.com/google-research/harness2",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -11,
-        "history": [
-          {
-            "date": "2026-12-21",
-            "stars": 30928,
-            "delta": 2277
-          },
-          {
-            "date": "2026-12-22",
-            "stars": 31830,
-            "delta": 2940
-          },
-          {
-            "date": "2026-12-23",
-            "stars": 32503,
-            "delta": 3192
-          },
-          {
-            "date": "2026-12-24",
-            "stars": 33064,
-            "delta": 3847
-          },
-          {
-            "date": "2026-12-25",
-            "stars": 33232,
-            "delta": 4010
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 33351,
-            "delta": 3811
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 33573,
-            "delta": 3219
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 33775,
-            "delta": 3131
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 33937,
-            "delta": 2301
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 23,
-        "repo_name": "Ikaleio/dubias",
-        "owner": "Ikaleio",
-        "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
-        "language": "TypeScript",
-        "stars": 8478,
-        "forks": 0,
-        "delta_stars": 2263,
-        "category": "도구·자동화",
-        "url": "https://github.com/Ikaleio/dubias",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -7,
-        "history": [
-          {
-            "date": "2026-12-26",
-            "stars": 7617,
-            "delta": 2773
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 7856,
-            "delta": 2842
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 8088,
-            "delta": 2769
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 8478,
-            "delta": 2263
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 24,
-        "repo_name": "sergebulaev/linkedin-skills",
-        "owner": "sergebulaev",
-        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-        "language": "Python",
-        "stars": 9050,
-        "forks": 0,
-        "delta_stars": 1953,
-        "category": "에이전트",
-        "url": "https://github.com/sergebulaev/linkedin-skills",
-        "topics": [],
-        "is_new": true,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 9050,
-            "delta": 1953
+            "date": "2026-12-30",
+            "stars": 55920,
+            "delta": 1800
           }
         ],
         "starred": false,
@@ -1838,23 +1868,28 @@
       },
       {
         "rank": 25,
-        "repo_name": "anhao/ai-pose-gallery-zh",
-        "owner": "anhao",
-        "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
-        "language": "TypeScript",
-        "stars": 12790,
+        "repo_name": "Gamer92000/echo-dot-assist",
+        "owner": "Gamer92000",
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "stars": 4566,
         "forks": 0,
-        "delta_stars": 1791,
-        "category": "LLM·RAG",
-        "url": "https://github.com/anhao/ai-pose-gallery-zh",
+        "delta_stars": 1641,
+        "category": "영상·미디어",
+        "url": "https://github.com/Gamer92000/echo-dot-assist",
         "topics": [],
-        "is_new": true,
-        "rank_change": 0,
+        "is_new": false,
+        "rank_change": 3,
         "history": [
           {
             "date": "2026-12-29",
-            "stars": 12790,
-            "delta": 1791
+            "stars": 4412,
+            "delta": 1556
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 4566,
+            "delta": 1641
           }
         ],
         "starred": false,
@@ -1863,18 +1898,153 @@
       },
       {
         "rank": 26,
+        "repo_name": "mlflow/mlflow",
+        "owner": "mlflow",
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "stars": 30869,
+        "forks": 0,
+        "delta_stars": 1505,
+        "category": "에이전트",
+        "url": "https://github.com/mlflow/mlflow",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 30869,
+            "delta": 1505
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 27,
+        "repo_name": "ruvnet/RuView",
+        "owner": "ruvnet",
+        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+        "language": "Rust",
+        "stars": 110820,
+        "forks": 0,
+        "delta_stars": 1485,
+        "category": "영상·미디어",
+        "url": "https://github.com/ruvnet/RuView",
+        "topics": [],
+        "is_new": false,
+        "rank_change": -12,
+        "history": [
+          {
+            "date": "2026-12-24",
+            "stars": 110097,
+            "delta": 2572
+          },
+          {
+            "date": "2026-12-25",
+            "stars": 110383,
+            "delta": 2829
+          },
+          {
+            "date": "2026-12-26",
+            "stars": 110462,
+            "delta": 2869
+          },
+          {
+            "date": "2026-12-27",
+            "stars": 110517,
+            "delta": 2857
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 110605,
+            "delta": 2856
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 110734,
+            "delta": 2819
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 110820,
+            "delta": 1485
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 28,
+        "repo_name": "NVIDIA/warp",
+        "owner": "NVIDIA",
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "language": "Python",
+        "stars": 8951,
+        "forks": 0,
+        "delta_stars": 1438,
+        "category": "교육·로드맵",
+        "url": "https://github.com/NVIDIA/warp",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 8951,
+            "delta": 1438
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 29,
+        "repo_name": "armanlife/arman-vpn-client",
+        "owner": "armanlife",
+        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "language": "Go",
+        "stars": 3121,
+        "forks": 0,
+        "delta_stars": 1436,
+        "category": "도구·자동화",
+        "url": "https://github.com/armanlife/arman-vpn-client",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 1,
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 3051,
+            "delta": 1428
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 3121,
+            "delta": 1436
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 30,
         "repo_name": "anomalyco/rune",
         "owner": "anomalyco",
         "description": "Rune: Native UI framework",
         "language": "Rust",
-        "stars": 15239,
+        "stars": 15366,
         "forks": 0,
-        "delta_stars": 1708,
+        "delta_stars": 1424,
         "category": "디자인·3D",
         "url": "https://github.com/anomalyco/rune",
         "topics": [],
         "is_new": false,
-        "rank_change": -3,
+        "rank_change": -4,
         "history": [
           {
             "date": "2026-12-23",
@@ -1910,156 +2080,11 @@
             "date": "2026-12-29",
             "stars": 15239,
             "delta": 1708
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 27,
-        "repo_name": "deepseek-ai/3FS",
-        "owner": "deepseek-ai",
-        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-        "language": "C++",
-        "stars": 13059,
-        "forks": 0,
-        "delta_stars": 1672,
-        "category": "LLM·RAG",
-        "url": "https://github.com/deepseek-ai/3FS",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -7,
-        "history": [
-          {
-            "date": "2026-12-23",
-            "stars": 12171,
-            "delta": 1383
           },
           {
-            "date": "2026-12-24",
-            "stars": 12563,
-            "delta": 1847
-          },
-          {
-            "date": "2026-12-25",
-            "stars": 12707,
-            "delta": 2094
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 12813,
-            "delta": 2137
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 12888,
-            "delta": 2021
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 12969,
-            "delta": 2004
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 13059,
-            "delta": 1672
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 28,
-        "repo_name": "Gamer92000/echo-dot-assist",
-        "owner": "Gamer92000",
-        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-        "language": "C",
-        "stars": 4412,
-        "forks": 0,
-        "delta_stars": 1556,
-        "category": "영상·미디어",
-        "url": "https://github.com/Gamer92000/echo-dot-assist",
-        "topics": [],
-        "is_new": true,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 4412,
-            "delta": 1556
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 29,
-        "repo_name": "google/skills",
-        "owner": "google",
-        "description": "Agent Skills for Google products and technologies",
-        "language": "Python",
-        "stars": 27913,
-        "forks": 0,
-        "delta_stars": 1474,
-        "category": "에이전트",
-        "url": "https://github.com/google/skills",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -4,
-        "history": [
-          {
-            "date": "2026-12-25",
-            "stars": 27481,
-            "delta": 1076
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 27669,
-            "delta": 1436
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 27734,
-            "delta": 1462
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 27820,
-            "delta": 1472
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 27913,
-            "delta": 1474
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 30,
-        "repo_name": "armanlife/arman-vpn-client",
-        "owner": "armanlife",
-        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-        "language": "Go",
-        "stars": 3051,
-        "forks": 0,
-        "delta_stars": 1428,
-        "category": "도구·자동화",
-        "url": "https://github.com/armanlife/arman-vpn-client",
-        "topics": [],
-        "is_new": true,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 3051,
-            "delta": 1428
+            "date": "2026-12-30",
+            "stars": 15366,
+            "delta": 1424
           }
         ],
         "starred": false,
@@ -2070,18 +2095,206 @@
     "daily": [
       {
         "rank": 1,
+        "repo_name": "BitterSecurity/Decepticon",
+        "owner": "BitterSecurity",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars": 30543,
+        "forks": 0,
+        "delta_stars": 2508,
+        "category": "에이전트",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 2,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 0
+          },
+          {
+            "week": "11-29",
+            "commits": 12
+          },
+          {
+            "week": "12-06",
+            "commits": 54
+          },
+          {
+            "week": "12-13",
+            "commits": 202
+          },
+          {
+            "week": "12-20",
+            "commits": 347
+          },
+          {
+            "week": "12-27",
+            "commits": 226
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 28563,
+            "delta": 1546
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 30543,
+            "delta": 2508
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 2,
+        "repo_name": "0x0funky/agent-sprite-forge",
+        "owner": "0x0funky",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "stars": 13262,
+        "forks": 0,
+        "delta_stars": 2086,
+        "category": "에이전트",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 2,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 0
+          },
+          {
+            "week": "11-29",
+            "commits": 14
+          },
+          {
+            "week": "12-06",
+            "commits": 14
+          },
+          {
+            "week": "12-13",
+            "commits": 0
+          },
+          {
+            "week": "12-20",
+            "commits": 13
+          },
+          {
+            "week": "12-27",
+            "commits": 35
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-26",
+            "stars": 7449,
+            "delta": 142
+          },
+          {
+            "date": "2026-12-27",
+            "stars": 8062,
+            "delta": 512
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 9129,
+            "delta": 770
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 11214,
+            "delta": 1492
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 13262,
+            "delta": 2086
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 3,
+        "repo_name": "thisnick/agent-wechat",
+        "owner": "thisnick",
+        "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
+        "language": "Rust",
+        "stars": 5236,
+        "forks": 0,
+        "delta_stars": 1877,
+        "category": "에이전트",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 7,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 128
+          },
+          {
+            "week": "11-29",
+            "commits": 278
+          },
+          {
+            "week": "12-06",
+            "commits": 506
+          },
+          {
+            "week": "12-13",
+            "commits": 176
+          },
+          {
+            "week": "12-20",
+            "commits": 515
+          },
+          {
+            "week": "12-27",
+            "commits": 2
+          }
+        ],
+        "history": [
+          {
+            "date": "2026-12-28",
+            "stars": 2456,
+            "delta": 1183
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 4001,
+            "delta": 841
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 5236,
+            "delta": 1877
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 4,
         "repo_name": "Panniantong/Agent-Reach",
         "owner": "Panniantong",
         "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars": 128927,
+        "stars": 130404,
         "forks": 0,
-        "delta_stars": 2232,
+        "delta_stars": 1676,
         "category": "에이전트",
         "url": "https://github.com/Panniantong/Agent-Reach",
         "topics": [],
         "is_new": false,
-        "rank_change": 0,
+        "rank_change": -3,
         "weekly_commits": [
           {
             "week": "11-22",
@@ -2118,6 +2331,11 @@
             "date": "2026-12-29",
             "stars": 128927,
             "delta": 2232
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 130404,
+            "delta": 1676
           }
         ],
         "starred": false,
@@ -2125,19 +2343,74 @@
         "memo": ""
       },
       {
-        "rank": 2,
+        "rank": 5,
+        "repo_name": "BaaRai/ARTEX",
+        "owner": "BaaRai",
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "language": "Go",
+        "stars": 58368,
+        "forks": 0,
+        "delta_stars": 1666,
+        "category": "에이전트",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 56660,
+            "delta": 1411
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 58368,
+            "delta": 1666
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 6,
+        "repo_name": "pingdotgg/t3code",
+        "owner": "pingdotgg",
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "language": "TypeScript",
+        "stars": 117248,
+        "forks": 0,
+        "delta_stars": 1526,
+        "category": "에이전트",
+        "url": "https://github.com/pingdotgg/t3code",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 117248,
+            "delta": 1526
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 7,
         "repo_name": "Thysrael/Horizon",
         "owner": "Thysrael",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars": 22877,
+        "stars": 23899,
         "forks": 0,
-        "delta_stars": 1853,
+        "delta_stars": 1197,
         "category": "기타",
         "url": "https://github.com/Thysrael/Horizon",
         "topics": [],
         "is_new": false,
-        "rank_change": 0,
+        "rank_change": -5,
         "weekly_commits": [
           {
             "week": "11-22",
@@ -2189,6 +2462,11 @@
             "date": "2026-12-29",
             "stars": 22877,
             "delta": 1853
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 23899,
+            "delta": 1197
           }
         ],
         "starred": false,
@@ -2196,116 +2474,50 @@
         "memo": ""
       },
       {
-        "rank": 3,
-        "repo_name": "BitterSecurity/Decepticon",
-        "owner": "BitterSecurity",
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "stars": 28563,
+        "rank": 8,
+        "repo_name": "mattpocock/skills",
+        "owner": "mattpocock",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": 360956,
         "forks": 0,
-        "delta_stars": 1546,
+        "delta_stars": 1134,
         "category": "에이전트",
-        "url": "https://github.com/BitterSecurity/Decepticon",
+        "url": "https://github.com/mattpocock/skills",
         "topics": [],
         "is_new": true,
         "rank_change": 0,
         "weekly_commits": [
           {
             "week": "11-22",
-            "commits": 0
+            "commits": 6
           },
           {
             "week": "11-29",
-            "commits": 12
+            "commits": 23
           },
           {
             "week": "12-06",
-            "commits": 54
-          },
-          {
-            "week": "12-13",
-            "commits": 202
-          },
-          {
-            "week": "12-20",
-            "commits": 347
-          },
-          {
-            "week": "12-27",
-            "commits": 105
-          }
-        ],
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 28563,
-            "delta": 1546
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 4,
-        "repo_name": "0x0funky/agent-sprite-forge",
-        "owner": "0x0funky",
-        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-        "language": "Python",
-        "stars": 11214,
-        "forks": 0,
-        "delta_stars": 1492,
-        "category": "에이전트",
-        "url": "https://github.com/0x0funky/agent-sprite-forge",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 6,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 0
-          },
-          {
-            "week": "11-29",
-            "commits": 14
-          },
-          {
-            "week": "12-06",
-            "commits": 14
-          },
-          {
-            "week": "12-13",
-            "commits": 0
-          },
-          {
-            "week": "12-20",
             "commits": 13
           },
           {
+            "week": "12-13",
+            "commits": 15
+          },
+          {
+            "week": "12-20",
+            "commits": 2
+          },
+          {
             "week": "12-27",
-            "commits": 11
+            "commits": 6
           }
         ],
         "history": [
           {
-            "date": "2026-12-26",
-            "stars": 7449,
-            "delta": 142
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 8062,
-            "delta": 512
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 9129,
-            "delta": 770
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 11214,
-            "delta": 1492
+            "date": "2026-12-30",
+            "stars": 360956,
+            "delta": 1134
           }
         ],
         "starred": false,
@@ -2313,44 +2525,45 @@
         "memo": ""
       },
       {
-        "rank": 5,
-        "repo_name": "BaaRai/ARTEX",
-        "owner": "BaaRai",
-        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-        "language": "Go",
-        "stars": 56660,
-        "forks": 0,
-        "delta_stars": 1411,
-        "category": "에이전트",
-        "url": "https://github.com/BaaRai/ARTEX",
-        "topics": [],
-        "is_new": true,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 56660,
-            "delta": 1411
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 6,
+        "rank": 9,
         "repo_name": "opendatalab/MinerU",
         "owner": "opendatalab",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars": 88513,
+        "stars": 89085,
         "forks": 0,
-        "delta_stars": 1071,
+        "delta_stars": 1025,
         "category": "에이전트",
         "url": "https://github.com/opendatalab/MinerU",
         "topics": [],
         "is_new": false,
-        "rank_change": 2,
+        "rank_change": -3,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 6
+          },
+          {
+            "week": "11-29",
+            "commits": 39
+          },
+          {
+            "week": "12-06",
+            "commits": 36
+          },
+          {
+            "week": "12-13",
+            "commits": 37
+          },
+          {
+            "week": "12-20",
+            "commits": 83
+          },
+          {
+            "week": "12-27",
+            "commits": 46
+          }
+        ],
         "history": [
           {
             "date": "2026-12-28",
@@ -2361,152 +2574,11 @@
             "date": "2026-12-29",
             "stars": 88513,
             "delta": 1071
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 7,
-        "repo_name": "lusor-ai/lusor",
-        "owner": "lusor-ai",
-        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "language": "TypeScript",
-        "stars": 2735,
-        "forks": 0,
-        "delta_stars": 920,
-        "category": "에이전트",
-        "url": "https://github.com/lusor-ai/lusor",
-        "topics": [],
-        "is_new": true,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-29",
-            "stars": 2735,
-            "delta": 920
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 8,
-        "repo_name": "sergebulaev/linkedin-skills",
-        "owner": "sergebulaev",
-        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-        "language": "Python",
-        "stars": 9050,
-        "forks": 0,
-        "delta_stars": 910,
-        "category": "에이전트",
-        "url": "https://github.com/sergebulaev/linkedin-skills",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 3,
-        "history": [
-          {
-            "date": "2026-12-28",
-            "stars": 8120,
-            "delta": 675
           },
           {
-            "date": "2026-12-29",
-            "stars": 9050,
-            "delta": 910
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 9,
-        "repo_name": "kalil0321/reverse-api-engineer",
-        "owner": "kalil0321",
-        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "language": "Python",
-        "stars": 14812,
-        "forks": 0,
-        "delta_stars": 843,
-        "category": "에이전트",
-        "url": "https://github.com/kalil0321/reverse-api-engineer",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -5,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 2
-          },
-          {
-            "week": "11-29",
-            "commits": 5
-          },
-          {
-            "week": "12-06",
-            "commits": 7
-          },
-          {
-            "week": "12-13",
-            "commits": 3
-          },
-          {
-            "week": "12-20",
-            "commits": 133
-          },
-          {
-            "week": "12-27",
-            "commits": 51
-          }
-        ],
-        "history": [
-          {
-            "date": "2026-12-21",
-            "stars": 6449,
-            "delta": 277
-          },
-          {
-            "date": "2026-12-22",
-            "stars": 6757,
-            "delta": 341
-          },
-          {
-            "date": "2026-12-23",
-            "stars": 7961,
-            "delta": 324
-          },
-          {
-            "date": "2026-12-24",
-            "stars": 8710,
-            "delta": 851
-          },
-          {
-            "date": "2026-12-25",
-            "stars": 10138,
-            "delta": 986
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 11626,
-            "delta": 1504
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 12939,
-            "delta": 1380
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 13974,
-            "delta": 1242
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 14812,
-            "delta": 843
+            "date": "2026-12-30",
+            "stars": 89085,
+            "delta": 1025
           }
         ],
         "starred": false,
@@ -2515,28 +2587,28 @@
       },
       {
         "rank": 10,
-        "repo_name": "thisnick/agent-wechat",
-        "owner": "thisnick",
-        "description": "Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端",
-        "language": "Rust",
-        "stars": 4001,
+        "repo_name": "OpenBMB/VoxCPM",
+        "owner": "OpenBMB",
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "language": "Python",
+        "stars": 46195,
         "forks": 0,
-        "delta_stars": 841,
-        "category": "에이전트",
-        "url": "https://github.com/thisnick/agent-wechat",
+        "delta_stars": 864,
+        "category": "영상·미디어",
+        "url": "https://github.com/OpenBMB/VoxCPM",
         "topics": [],
         "is_new": false,
-        "rank_change": -5,
+        "rank_change": 9,
         "history": [
           {
-            "date": "2026-12-28",
-            "stars": 2456,
-            "delta": 1183
+            "date": "2026-12-29",
+            "stars": 45594,
+            "delta": 345
           },
           {
-            "date": "2026-12-29",
-            "stars": 4001,
-            "delta": 841
+            "date": "2026-12-30",
+            "stars": 46195,
+            "delta": 864
           }
         ],
         "starred": false,
@@ -2545,28 +2617,59 @@
       },
       {
         "rank": 11,
-        "repo_name": "anhao/ai-pose-gallery-zh",
-        "owner": "anhao",
-        "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+        "repo_name": "heygen-com/hyperframes",
+        "owner": "heygen-com",
+        "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stars": 12790,
+        "stars": 116418,
         "forks": 0,
-        "delta_stars": 800,
-        "category": "LLM·RAG",
-        "url": "https://github.com/anhao/ai-pose-gallery-zh",
+        "delta_stars": 722,
+        "category": "에이전트",
+        "url": "https://github.com/heygen-com/hyperframes",
         "topics": [],
         "is_new": false,
-        "rank_change": 6,
+        "rank_change": 4,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 577
+          },
+          {
+            "week": "11-29",
+            "commits": 414
+          },
+          {
+            "week": "12-06",
+            "commits": 573
+          },
+          {
+            "week": "12-13",
+            "commits": 395
+          },
+          {
+            "week": "12-20",
+            "commits": 485
+          },
+          {
+            "week": "12-27",
+            "commits": 207
+          }
+        ],
         "history": [
           {
             "date": "2026-12-28",
-            "stars": 12056,
-            "delta": 492
+            "stars": 115056,
+            "delta": 606
           },
           {
             "date": "2026-12-29",
-            "stars": 12790,
-            "delta": 800
+            "stars": 115773,
+            "delta": 674
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 116418,
+            "delta": 722
           }
         ],
         "starred": false,
@@ -2575,18 +2678,163 @@
       },
       {
         "rank": 12,
+        "repo_name": "HeyPuter/everything",
+        "owner": "HeyPuter",
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "stars": 17668,
+        "forks": 0,
+        "delta_stars": 692,
+        "category": "디자인·3D",
+        "url": "https://github.com/HeyPuter/everything",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 17668,
+            "delta": 692
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 13,
+        "repo_name": "lusor-ai/lusor",
+        "owner": "lusor-ai",
+        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "language": "TypeScript",
+        "stars": 3095,
+        "forks": 0,
+        "delta_stars": 662,
+        "category": "에이전트",
+        "url": "https://github.com/lusor-ai/lusor",
+        "topics": [],
+        "is_new": false,
+        "rank_change": -6,
+        "history": [
+          {
+            "date": "2026-12-29",
+            "stars": 2735,
+            "delta": 920
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 3095,
+            "delta": 662
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 14,
+        "repo_name": "pbakaus/impeccable",
+        "owner": "pbakaus",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "stars": 133104,
+        "forks": 0,
+        "delta_stars": 561,
+        "category": "에이전트",
+        "url": "https://github.com/pbakaus/impeccable",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 133104,
+            "delta": 561
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 15,
+        "repo_name": "physicsdolphin/nv-uefi-unlocker",
+        "owner": "physicsdolphin",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
+        "language": "Rust",
+        "stars": 4553,
+        "forks": 0,
+        "delta_stars": 541,
+        "category": "기타",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "topics": [],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 4553,
+            "delta": 541
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 16,
+        "repo_name": "yushui2022/Moltskin-Browser",
+        "owner": "yushui2022",
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+        "language": "Python",
+        "stars": 2223,
+        "forks": 0,
+        "delta_stars": 480,
+        "category": "에이전트",
+        "url": "https://github.com/yushui2022/Moltskin-Browser",
+        "topics": [],
+        "is_new": false,
+        "rank_change": 1,
+        "history": [
+          {
+            "date": "2026-12-27",
+            "stars": 842,
+            "delta": 370
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 1207,
+            "delta": 227
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 1800,
+            "delta": 532
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 2223,
+            "delta": 480
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 17,
         "repo_name": "thesysdev/openui",
         "owner": "thesysdev",
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
-        "stars": 28182,
+        "stars": 28487,
         "forks": 0,
-        "delta_stars": 713,
+        "delta_stars": 409,
         "category": "디자인·3D",
         "url": "https://github.com/thesysdev/openui",
         "topics": [],
         "is_new": false,
-        "rank_change": -3,
+        "rank_change": -5,
         "history": [
           {
             "date": "2026-12-26",
@@ -2607,192 +2855,11 @@
             "date": "2026-12-29",
             "stars": 28182,
             "delta": 713
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 13,
-        "repo_name": "openai/whisper",
-        "owner": "openai",
-        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-        "language": "Python",
-        "stars": 116715,
-        "forks": 0,
-        "delta_stars": 683,
-        "category": "LLM·RAG",
-        "url": "https://github.com/openai/whisper",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 12,
-        "history": [
-          {
-            "date": "2026-12-28",
-            "stars": 116343,
-            "delta": 204
           },
           {
-            "date": "2026-12-29",
-            "stars": 116715,
-            "delta": 683
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 14,
-        "repo_name": "NVIDIA/warp",
-        "owner": "NVIDIA",
-        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "language": "Python",
-        "stars": 8777,
-        "forks": 0,
-        "delta_stars": 680,
-        "category": "교육·로드맵",
-        "url": "https://github.com/NVIDIA/warp",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 8,
-        "history": [
-          {
-            "date": "2026-12-28",
-            "stars": 8118,
-            "delta": 230
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 8777,
-            "delta": 680
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 15,
-        "repo_name": "heygen-com/hyperframes",
-        "owner": "heygen-com",
-        "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
-        "language": "TypeScript",
-        "stars": 115773,
-        "forks": 0,
-        "delta_stars": 674,
-        "category": "에이전트",
-        "url": "https://github.com/heygen-com/hyperframes",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -1,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 525
-          },
-          {
-            "week": "11-29",
-            "commits": 333
-          },
-          {
-            "week": "12-06",
-            "commits": 496
-          },
-          {
-            "week": "12-13",
-            "commits": 333
-          },
-          {
-            "week": "12-20",
-            "commits": 420
-          },
-          {
-            "week": "12-27",
-            "commits": 119
-          }
-        ],
-        "history": [
-          {
-            "date": "2026-12-28",
-            "stars": 115056,
-            "delta": 606
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 115773,
-            "delta": 674
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 16,
-        "repo_name": "google/or-tools",
-        "owner": "google",
-        "description": "Google's Operations Research tools:",
-        "language": "C++",
-        "stars": 16631,
-        "forks": 0,
-        "delta_stars": 605,
-        "category": "기타",
-        "url": "https://github.com/google/or-tools",
-        "topics": [],
-        "is_new": false,
-        "rank_change": -4,
-        "history": [
-          {
-            "date": "2026-12-27",
-            "stars": 15331,
-            "delta": 207
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 16001,
-            "delta": 649
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 16631,
-            "delta": 605
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 17,
-        "repo_name": "yushui2022/Moltskin-Browser",
-        "owner": "yushui2022",
-        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
-        "language": "Python",
-        "stars": 1800,
-        "forks": 0,
-        "delta_stars": 532,
-        "category": "에이전트",
-        "url": "https://github.com/yushui2022/Moltskin-Browser",
-        "topics": [],
-        "is_new": false,
-        "rank_change": 6,
-        "history": [
-          {
-            "date": "2026-12-27",
-            "stars": 842,
-            "delta": 370
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 1207,
-            "delta": 227
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 1800,
-            "delta": 532
+            "date": "2026-12-30",
+            "stars": 28487,
+            "delta": 409
           }
         ],
         "starred": false,
@@ -2801,23 +2868,23 @@
       },
       {
         "rank": 18,
-        "repo_name": "tashfeenahmed/freellmapi",
-        "owner": "tashfeenahmed",
-        "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
-        "language": "TypeScript",
-        "stars": 70158,
+        "repo_name": "bytedance/deer-flow",
+        "owner": "bytedance",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "stars": 87500,
         "forks": 0,
-        "delta_stars": 393,
-        "category": "LLM·RAG",
-        "url": "https://github.com/tashfeenahmed/freellmapi",
+        "delta_stars": 401,
+        "category": "에이전트",
+        "url": "https://github.com/bytedance/deer-flow",
         "topics": [],
         "is_new": true,
         "rank_change": 0,
         "history": [
           {
-            "date": "2026-12-29",
-            "stars": 70158,
-            "delta": 393
+            "date": "2026-12-30",
+            "stars": 87500,
+            "delta": 401
           }
         ],
         "starred": false,
@@ -2826,23 +2893,28 @@
       },
       {
         "rank": 19,
-        "repo_name": "OpenBMB/VoxCPM",
-        "owner": "OpenBMB",
-        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-        "language": "Python",
-        "stars": 45594,
+        "repo_name": "tashfeenahmed/freellmapi",
+        "owner": "tashfeenahmed",
+        "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+        "language": "TypeScript",
+        "stars": 70506,
         "forks": 0,
-        "delta_stars": 345,
-        "category": "영상·미디어",
-        "url": "https://github.com/OpenBMB/VoxCPM",
+        "delta_stars": 393,
+        "category": "LLM·RAG",
+        "url": "https://github.com/tashfeenahmed/freellmapi",
         "topics": [],
-        "is_new": true,
-        "rank_change": 0,
+        "is_new": false,
+        "rank_change": -1,
         "history": [
           {
             "date": "2026-12-29",
-            "stars": 45594,
-            "delta": 345
+            "stars": 70158,
+            "delta": 393
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 70506,
+            "delta": 393
           }
         ],
         "starred": false,
@@ -2851,23 +2923,49 @@
       },
       {
         "rank": 20,
-        "repo_name": "Jakeschincariol/youtube-agent-skill",
-        "owner": "Jakeschincariol",
-        "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+        "repo_name": "NousResearch/hermes-agent",
+        "owner": "NousResearch",
+        "description": "The agent that grows with you",
         "language": "Python",
-        "stars": 12306,
+        "stars": 277572,
         "forks": 0,
-        "delta_stars": 259,
+        "delta_stars": 390,
         "category": "에이전트",
-        "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "url": "https://github.com/NousResearch/hermes-agent",
         "topics": [],
         "is_new": true,
         "rank_change": 0,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 2771
+          },
+          {
+            "week": "11-29",
+            "commits": 4239
+          },
+          {
+            "week": "12-06",
+            "commits": 5162
+          },
+          {
+            "week": "12-13",
+            "commits": 5062
+          },
+          {
+            "week": "12-20",
+            "commits": 3909
+          },
+          {
+            "week": "12-27",
+            "commits": 2570
+          }
+        ],
         "history": [
           {
-            "date": "2026-12-29",
-            "stars": 12306,
-            "delta": 259
+            "date": "2026-12-30",
+            "stars": 277572,
+            "delta": 390
           }
         ],
         "starred": false,
@@ -2876,23 +2974,33 @@
       },
       {
         "rank": 21,
-        "repo_name": "agegr/pi-web",
-        "owner": "agegr",
-        "description": "Web UI for the pi coding agent",
+        "repo_name": "anhao/ai-pose-gallery-zh",
+        "owner": "anhao",
+        "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
         "language": "TypeScript",
-        "stars": 9740,
+        "stars": 13084,
         "forks": 0,
-        "delta_stars": 254,
-        "category": "에이전트",
-        "url": "https://github.com/agegr/pi-web",
+        "delta_stars": 377,
+        "category": "LLM·RAG",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh",
         "topics": [],
-        "is_new": true,
-        "rank_change": 0,
+        "is_new": false,
+        "rank_change": -10,
         "history": [
           {
+            "date": "2026-12-28",
+            "stars": 12056,
+            "delta": 492
+          },
+          {
             "date": "2026-12-29",
-            "stars": 9740,
-            "delta": 254
+            "stars": 12790,
+            "delta": 800
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 13084,
+            "delta": 377
           }
         ],
         "starred": false,
@@ -2901,23 +3009,23 @@
       },
       {
         "rank": 22,
-        "repo_name": "Companion-Inc/feynman",
-        "owner": "Companion-Inc",
-        "description": "The open source AI research agent.",
+        "repo_name": "shinyobjectz/raea",
+        "owner": "shinyobjectz",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
         "language": "TypeScript",
-        "stars": 10936,
+        "stars": 7955,
         "forks": 0,
-        "delta_stars": 228,
-        "category": "에이전트",
-        "url": "https://github.com/Companion-Inc/feynman",
+        "delta_stars": 295,
+        "category": "영상·미디어",
+        "url": "https://github.com/shinyobjectz/raea",
         "topics": [],
         "is_new": true,
         "rank_change": 0,
         "history": [
           {
-            "date": "2026-12-29",
-            "stars": 10936,
-            "delta": 228
+            "date": "2026-12-30",
+            "stars": 7955,
+            "delta": 295
           }
         ],
         "starred": false,
@@ -2926,23 +3034,23 @@
       },
       {
         "rank": 23,
-        "repo_name": "iptv-org/iptv",
-        "owner": "iptv-org",
-        "description": "Collection of publicly available IPTV channels from all over the world",
-        "language": "TypeScript",
-        "stars": 147906,
+        "repo_name": "infiniflow/ragflow",
+        "owner": "infiniflow",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "stars": 96737,
         "forks": 0,
-        "delta_stars": 141,
-        "category": "기타",
-        "url": "https://github.com/iptv-org/iptv",
+        "delta_stars": 280,
+        "category": "에이전트",
+        "url": "https://github.com/infiniflow/ragflow",
         "topics": [],
         "is_new": true,
         "rank_change": 0,
         "history": [
           {
-            "date": "2026-12-29",
-            "stars": 147906,
-            "delta": 141
+            "date": "2026-12-30",
+            "stars": 96737,
+            "delta": 280
           }
         ],
         "starred": false,
@@ -2951,23 +3059,23 @@
       },
       {
         "rank": 24,
-        "repo_name": "flectar/mail",
-        "owner": "flectar",
-        "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-        "language": "Rust",
-        "stars": 5862,
+        "repo_name": "usestrix/strix",
+        "owner": "usestrix",
+        "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+        "language": "Python",
+        "stars": 83276,
         "forks": 0,
-        "delta_stars": 136,
-        "category": "디자인·3D",
-        "url": "https://github.com/flectar/mail",
+        "delta_stars": 268,
+        "category": "기타",
+        "url": "https://github.com/usestrix/strix",
         "topics": [],
         "is_new": true,
         "rank_change": 0,
         "history": [
           {
-            "date": "2026-12-29",
-            "stars": 5862,
-            "delta": 136
+            "date": "2026-12-30",
+            "stars": 83276,
+            "delta": 268
           }
         ],
         "starred": false,
@@ -2976,23 +3084,23 @@
       },
       {
         "rank": 25,
-        "repo_name": "ruvnet/ruflo",
-        "owner": "ruvnet",
-        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "repo_name": "remotion-dev/remotion",
+        "owner": "remotion-dev",
+        "description": "🎥 Make videos programmatically with React",
         "language": "TypeScript",
-        "stars": 85568,
+        "stars": 82350,
         "forks": 0,
-        "delta_stars": 130,
-        "category": "에이전트",
-        "url": "https://github.com/ruvnet/ruflo",
+        "delta_stars": 220,
+        "category": "영상·미디어",
+        "url": "https://github.com/remotion-dev/remotion",
         "topics": [],
         "is_new": true,
         "rank_change": 0,
         "history": [
           {
-            "date": "2026-12-29",
-            "stars": 85568,
-            "delta": 130
+            "date": "2026-12-30",
+            "stars": 82350,
+            "delta": 220
           }
         ],
         "starred": false,
@@ -3007,9 +3115,9 @@
         "owner": "codecrafters-io",
         "description": "Master programming by recreating your favorite technologies from scratch.",
         "language": "Markdown",
-        "stars": 571856,
-        "forks": 53275,
-        "delta_stars": 304,
+        "stars": 572102,
+        "forks": 53301,
+        "delta_stars": 246,
         "category": "디자인·3D",
         "url": "https://github.com/codecrafters-io/build-your-own-x",
         "topics": [
@@ -3044,7 +3152,7 @@
           },
           {
             "week": "12-27",
-            "commits": 0
+            "commits": 1
           }
         ],
         "history": [
@@ -3107,6 +3215,11 @@
             "date": "2026-12-29",
             "stars": 571856,
             "delta": 304
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 572102,
+            "delta": 246
           }
         ],
         "starred": false,
@@ -3119,9 +3232,9 @@
         "owner": "public-apis",
         "description": "A collective list of free APIs",
         "language": "Python",
-        "stars": 506919,
-        "forks": 57945,
-        "delta_stars": 240,
+        "stars": 507170,
+        "forks": 58026,
+        "delta_stars": 251,
         "category": "기타",
         "url": "https://github.com/public-apis/public-apis",
         "topics": [
@@ -3219,6 +3332,11 @@
             "date": "2026-12-29",
             "stars": 506919,
             "delta": 240
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 507170,
+            "delta": 251
           }
         ],
         "starred": false,
@@ -3231,9 +3349,9 @@
         "owner": "EbookFoundation",
         "description": ":books: Freely available programming books",
         "language": "Python",
-        "stars": 404540,
-        "forks": 67445,
-        "delta_stars": 75,
+        "stars": 404576,
+        "forks": 67467,
+        "delta_stars": 36,
         "category": "교육·로드맵",
         "url": "https://github.com/EbookFoundation/free-programming-books",
         "topics": [
@@ -3268,7 +3386,7 @@
           },
           {
             "week": "12-27",
-            "commits": 35
+            "commits": 37
           }
         ],
         "history": [
@@ -3331,6 +3449,11 @@
             "date": "2026-12-29",
             "stars": 404540,
             "delta": 75
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 404576,
+            "delta": 36
           }
         ],
         "starred": false,
@@ -3343,9 +3466,9 @@
         "owner": "openclaw",
         "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
         "language": "TypeScript",
-        "stars": 397003,
-        "forks": 83296,
-        "delta_stars": 68,
+        "stars": 397059,
+        "forks": 83305,
+        "delta_stars": 56,
         "category": "에이전트",
         "url": "https://github.com/openclaw/openclaw",
         "topics": [
@@ -3380,7 +3503,7 @@
           },
           {
             "week": "12-27",
-            "commits": 1209
+            "commits": 1798
           }
         ],
         "history": [
@@ -3443,6 +3566,11 @@
             "date": "2026-12-29",
             "stars": 397003,
             "delta": 68
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 397059,
+            "delta": 56
           }
         ],
         "starred": false,
@@ -3455,9 +3583,9 @@
         "owner": "jwasham",
         "description": "A complete computer science study plan to become a software engineer.",
         "language": "Unknown",
-        "stars": 366235,
-        "forks": 85221,
-        "delta_stars": 39,
+        "stars": 366285,
+        "forks": 85215,
+        "delta_stars": 50,
         "category": "교육·로드맵",
         "url": "https://github.com/jwasham/coding-interview-university",
         "topics": [
@@ -3555,6 +3683,11 @@
             "date": "2026-12-29",
             "stars": 366235,
             "delta": 39
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 366285,
+            "delta": 50
           }
         ],
         "starred": false,
@@ -3567,9 +3700,9 @@
         "owner": "mattpocock",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 359614,
-        "forks": 30436,
-        "delta_stars": 965,
+        "stars": 360956,
+        "forks": 30549,
+        "delta_stars": 1342,
         "category": "에이전트",
         "url": "https://github.com/mattpocock/skills",
         "topics": [],
@@ -3661,6 +3794,11 @@
             "date": "2026-12-29",
             "stars": 359614,
             "delta": 965
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 360956,
+            "delta": 1342
           }
         ],
         "starred": false,
@@ -3673,9 +3811,9 @@
         "owner": "awesome-selfhosted",
         "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
         "language": "Unknown",
-        "stars": 350995,
-        "forks": 16302,
-        "delta_stars": 413,
+        "stars": 351322,
+        "forks": 16307,
+        "delta_stars": 327,
         "category": "교육·로드맵",
         "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
         "topics": [
@@ -3773,6 +3911,11 @@
             "date": "2026-12-29",
             "stars": 350995,
             "delta": 413
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 351322,
+            "delta": 327
           }
         ],
         "starred": false,
@@ -3785,9 +3928,9 @@
         "owner": "obra",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 345143,
-        "forks": 30586,
-        "delta_stars": 558,
+        "stars": 345625,
+        "forks": 30632,
+        "delta_stars": 482,
         "category": "에이전트",
         "url": "https://github.com/obra/superpowers",
         "topics": [
@@ -3885,6 +4028,11 @@
             "date": "2026-12-29",
             "stars": 345143,
             "delta": 558
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 345625,
+            "delta": 482
           }
         ],
         "starred": false,
@@ -3897,9 +4045,9 @@
         "owner": "affaan-m",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
-        "stars": 331169,
-        "forks": 48204,
-        "delta_stars": 696,
+        "stars": 331779,
+        "forks": 48270,
+        "delta_stars": 610,
         "category": "에이전트",
         "url": "https://github.com/affaan-m/ECC",
         "topics": [
@@ -3997,6 +4145,11 @@
             "date": "2026-12-29",
             "stars": 331169,
             "delta": 696
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 331779,
+            "delta": 610
           }
         ],
         "starred": false,
@@ -4009,9 +4162,9 @@
         "owner": "NousResearch",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars": 277025,
-        "forks": 63727,
-        "delta_stars": 316,
+        "stars": 277572,
+        "forks": 63835,
+        "delta_stars": 547,
         "category": "에이전트",
         "url": "https://github.com/NousResearch/hermes-agent",
         "topics": [
@@ -4026,27 +4179,27 @@
         "weekly_commits": [
           {
             "week": "11-22",
-            "commits": 2760
+            "commits": 2771
           },
           {
             "week": "11-29",
-            "commits": 4221
+            "commits": 4239
           },
           {
             "week": "12-06",
-            "commits": 5149
+            "commits": 5162
           },
           {
             "week": "12-13",
-            "commits": 5033
+            "commits": 5062
           },
           {
             "week": "12-20",
-            "commits": 3845
+            "commits": 3909
           },
           {
             "week": "12-27",
-            "commits": 1780
+            "commits": 2570
           }
         ],
         "history": [
@@ -4109,6 +4262,11 @@
             "date": "2026-12-29",
             "stars": 277025,
             "delta": 316
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 277572,
+            "delta": 547
           }
         ],
         "starred": false,
@@ -4121,9 +4279,9 @@
         "owner": "anomalyco",
         "description": "The open source coding agent.",
         "language": "Rust",
-        "stars": 237320,
-        "forks": 32897,
-        "delta_stars": 377,
+        "stars": 237674,
+        "forks": 32962,
+        "delta_stars": 354,
         "category": "에이전트",
         "url": "https://github.com/anomalyco/opencode",
         "topics": [],
@@ -4152,7 +4310,7 @@
           },
           {
             "week": "12-27",
-            "commits": 231
+            "commits": 318
           }
         ],
         "history": [
@@ -4215,6 +4373,11 @@
             "date": "2026-12-29",
             "stars": 237320,
             "delta": 377
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 237674,
+            "delta": 354
           }
         ],
         "starred": false,
@@ -4227,9 +4390,9 @@
         "owner": "yt-dlp",
         "description": "A feature-rich command-line audio/video downloader",
         "language": "Python",
-        "stars": 219203,
-        "forks": 19459,
-        "delta_stars": 281,
+        "stars": 219438,
+        "forks": 19476,
+        "delta_stars": 235,
         "category": "영상·미디어",
         "url": "https://github.com/yt-dlp/yt-dlp",
         "topics": [
@@ -4327,6 +4490,11 @@
             "date": "2026-12-29",
             "stars": 219203,
             "delta": 281
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 219438,
+            "delta": 235
           }
         ],
         "starred": false,
@@ -4339,9 +4507,9 @@
         "owner": "huggingface",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "language": "Python",
-        "stars": 170476,
-        "forks": 35648,
-        "delta_stars": 55,
+        "stars": 170507,
+        "forks": 35657,
+        "delta_stars": 31,
         "category": "LLM·RAG",
         "url": "https://github.com/huggingface/transformers",
         "topics": [
@@ -4376,7 +4544,7 @@
           },
           {
             "week": "12-27",
-            "commits": 41
+            "commits": 71
           }
         ],
         "history": [
@@ -4439,6 +4607,11 @@
             "date": "2026-12-29",
             "stars": 170476,
             "delta": 55
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 170507,
+            "delta": 31
           }
         ],
         "starred": false,
@@ -4451,9 +4624,9 @@
         "owner": "Graphify-Labs",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
         "language": "Python",
-        "stars": 166066,
-        "forks": 16067,
-        "delta_stars": 440,
+        "stars": 166556,
+        "forks": 16100,
+        "delta_stars": 490,
         "category": "LLM·RAG",
         "url": "https://github.com/Graphify-Labs/graphify",
         "topics": [
@@ -4488,7 +4661,7 @@
           },
           {
             "week": "12-27",
-            "commits": 6
+            "commits": 40
           }
         ],
         "history": [
@@ -4551,6 +4724,11 @@
             "date": "2026-12-29",
             "stars": 166066,
             "delta": 440
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 166556,
+            "delta": 490
           }
         ],
         "starred": false,
@@ -4563,9 +4741,9 @@
         "owner": "langgenius",
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
         "language": "Python",
-        "stars": 163892,
-        "forks": 26034,
-        "delta_stars": 52,
+        "stars": 163959,
+        "forks": 26057,
+        "delta_stars": 67,
         "category": "LLM·RAG",
         "url": "https://github.com/langgenius/dify",
         "topics": [
@@ -4600,7 +4778,7 @@
           },
           {
             "week": "12-27",
-            "commits": 64
+            "commits": 117
           }
         ],
         "history": [
@@ -4663,6 +4841,11 @@
             "date": "2026-12-29",
             "stars": 163892,
             "delta": 52
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 163959,
+            "delta": 67
           }
         ],
         "starred": false,
@@ -4675,9 +4858,9 @@
         "owner": "open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
         "language": "Svelte",
-        "stars": 162387,
-        "forks": 23520,
-        "delta_stars": 114,
+        "stars": 162483,
+        "forks": 23525,
+        "delta_stars": 96,
         "category": "LLM·RAG",
         "url": "https://github.com/open-webui/open-webui",
         "topics": [
@@ -4749,6 +4932,11 @@
             "date": "2026-12-29",
             "stars": 162387,
             "delta": 114
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 162483,
+            "delta": 96
           }
         ],
         "starred": false,
@@ -4761,9 +4949,9 @@
         "owner": "Comfy-Org",
         "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
         "language": "Python",
-        "stars": 153660,
-        "forks": 18570,
-        "delta_stars": 217,
+        "stars": 153835,
+        "forks": 18599,
+        "delta_stars": 175,
         "category": "LLM·RAG",
         "url": "https://github.com/Comfy-Org/ComfyUI",
         "topics": [
@@ -4835,6 +5023,11 @@
             "date": "2026-12-29",
             "stars": 153660,
             "delta": 217
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 153835,
+            "delta": 175
           }
         ],
         "starred": false,
@@ -4843,99 +5036,13 @@
       },
       {
         "rank": 18,
-        "repo_name": "langchain-ai/langchain",
-        "owner": "langchain-ai",
-        "description": "The agent engineering platform.",
-        "language": "Python",
-        "stars": 151311,
-        "forks": 25410,
-        "delta_stars": 47,
-        "category": "LLM·RAG",
-        "url": "https://github.com/langchain-ai/langchain",
-        "topics": [
-          "agents",
-          "ai",
-          "ai-agents",
-          "anthropic",
-          "chatgpt"
-        ],
-        "is_new": false,
-        "rank_change": 0,
-        "history": [
-          {
-            "date": "2026-12-18",
-            "stars": 150918,
-            "delta": 0
-          },
-          {
-            "date": "2026-12-19",
-            "stars": 150947,
-            "delta": 29
-          },
-          {
-            "date": "2026-12-20",
-            "stars": 150964,
-            "delta": 17
-          },
-          {
-            "date": "2026-12-21",
-            "stars": 150998,
-            "delta": 34
-          },
-          {
-            "date": "2026-12-22",
-            "stars": 151053,
-            "delta": 55
-          },
-          {
-            "date": "2026-12-23",
-            "stars": 151111,
-            "delta": 58
-          },
-          {
-            "date": "2026-12-24",
-            "stars": 151124,
-            "delta": 13
-          },
-          {
-            "date": "2026-12-25",
-            "stars": 151156,
-            "delta": 32
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 151191,
-            "delta": 35
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 151224,
-            "delta": 33
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 151264,
-            "delta": 40
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 151311,
-            "delta": 47
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 19,
         "repo_name": "harry0703/MoneyPrinterTurbo",
         "owner": "harry0703",
         "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
         "language": "Python",
-        "stars": 151203,
-        "forks": 24463,
-        "delta_stars": 131,
+        "stars": 151342,
+        "forks": 24482,
+        "delta_stars": 139,
         "category": "영상·미디어",
         "url": "https://github.com/harry0703/MoneyPrinterTurbo",
         "topics": [
@@ -4946,7 +5053,7 @@
           "llm"
         ],
         "is_new": false,
-        "rank_change": 0,
+        "rank_change": 1,
         "history": [
           {
             "date": "2026-12-18",
@@ -5007,6 +5114,102 @@
             "date": "2026-12-29",
             "stars": 151203,
             "delta": 131
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 151342,
+            "delta": 139
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 19,
+        "repo_name": "langchain-ai/langchain",
+        "owner": "langchain-ai",
+        "description": "The agent engineering platform.",
+        "language": "Python",
+        "stars": 151335,
+        "forks": 25413,
+        "delta_stars": 24,
+        "category": "LLM·RAG",
+        "url": "https://github.com/langchain-ai/langchain",
+        "topics": [
+          "agents",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "chatgpt"
+        ],
+        "is_new": false,
+        "rank_change": -1,
+        "history": [
+          {
+            "date": "2026-12-18",
+            "stars": 150918,
+            "delta": 0
+          },
+          {
+            "date": "2026-12-19",
+            "stars": 150947,
+            "delta": 29
+          },
+          {
+            "date": "2026-12-20",
+            "stars": 150964,
+            "delta": 17
+          },
+          {
+            "date": "2026-12-21",
+            "stars": 150998,
+            "delta": 34
+          },
+          {
+            "date": "2026-12-22",
+            "stars": 151053,
+            "delta": 55
+          },
+          {
+            "date": "2026-12-23",
+            "stars": 151111,
+            "delta": 58
+          },
+          {
+            "date": "2026-12-24",
+            "stars": 151124,
+            "delta": 13
+          },
+          {
+            "date": "2026-12-25",
+            "stars": 151156,
+            "delta": 32
+          },
+          {
+            "date": "2026-12-26",
+            "stars": 151191,
+            "delta": 35
+          },
+          {
+            "date": "2026-12-27",
+            "stars": 151224,
+            "delta": 33
+          },
+          {
+            "date": "2026-12-28",
+            "stars": 151264,
+            "delta": 40
+          },
+          {
+            "date": "2026-12-29",
+            "stars": 151311,
+            "delta": 47
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 151335,
+            "delta": 24
           }
         ],
         "starred": false,
@@ -5019,9 +5222,9 @@
         "owner": "VoltAgent",
         "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
         "language": "Unknown",
-        "stars": 148065,
-        "forks": 15727,
-        "delta_stars": 744,
+        "stars": 148843,
+        "forks": 15767,
+        "delta_stars": 778,
         "category": "디자인·3D",
         "url": "https://github.com/VoltAgent/awesome-design-md",
         "topics": [
@@ -5093,6 +5296,11 @@
             "date": "2026-12-29",
             "stars": 148065,
             "delta": 744
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 148843,
+            "delta": 778
           }
         ],
         "starred": false,
@@ -5105,9 +5313,9 @@
         "owner": "ytdl-org",
         "description": "Command-line program to download videos from YouTube.com and other video sites",
         "language": "Python",
-        "stars": 141897,
-        "forks": 10679,
-        "delta_stars": 10,
+        "stars": 141900,
+        "forks": 10681,
+        "delta_stars": 3,
         "category": "영상·미디어",
         "url": "https://github.com/ytdl-org/youtube-dl",
         "topics": [],
@@ -5173,6 +5381,11 @@
             "date": "2026-12-29",
             "stars": 141897,
             "delta": 10
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 141900,
+            "delta": 3
           }
         ],
         "starred": false,
@@ -5185,9 +5398,9 @@
         "owner": "debpalash",
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
-        "stars": 137298,
-        "forks": 15403,
-        "delta_stars": 708,
+        "stars": 137845,
+        "forks": 15464,
+        "delta_stars": 547,
         "category": "영상·미디어",
         "url": "https://github.com/debpalash/VoiceStudio",
         "topics": [
@@ -5259,6 +5472,11 @@
             "date": "2026-12-29",
             "stars": 137298,
             "delta": 708
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 137845,
+            "delta": 547
           }
         ],
         "starred": false,
@@ -5271,9 +5489,9 @@
         "owner": "mui",
         "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
         "language": "JavaScript",
-        "stars": 99610,
-        "forks": 32468,
-        "delta_stars": 10,
+        "stars": 99613,
+        "forks": 32462,
+        "delta_stars": 3,
         "category": "디자인·3D",
         "url": "https://github.com/mui/material-ui",
         "topics": [
@@ -5345,6 +5563,11 @@
             "date": "2026-12-29",
             "stars": 99610,
             "delta": 10
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 99613,
+            "delta": 3
           }
         ],
         "starred": false,
@@ -5357,9 +5580,9 @@
         "owner": "ByteByteGoHq",
         "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
         "language": "Unknown",
-        "stars": 91940,
-        "forks": 10235,
-        "delta_stars": 16,
+        "stars": 92022,
+        "forks": 10241,
+        "delta_stars": 82,
         "category": "디자인·3D",
         "url": "https://github.com/ByteByteGoHq/system-design-101",
         "topics": [
@@ -5386,6 +5609,11 @@
             "date": "2026-12-29",
             "stars": 91940,
             "delta": 16
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 92022,
+            "delta": 82
           }
         ],
         "starred": false,
@@ -5400,7 +5628,7 @@
         "owner": "fleetbase",
         "description": "Modular logistics and supply chain operating system (LSOS)",
         "language": "JavaScript",
-        "stars": 5198,
+        "stars": 5201,
         "forks": 1343,
         "delta_stars": 3,
         "category": "항공·물류",
@@ -5505,6 +5733,11 @@
             "date": "2026-12-29",
             "stars": 5198,
             "delta": 3
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 5201,
+            "delta": 3
           }
         ],
         "starred": false,
@@ -5517,8 +5750,8 @@
         "owner": "GreaterWMS",
         "description": "This Inventory management system is the currently Ford Asia Pacific after-sales logistics warehousing supply chain process . After I leave Ford , I start this project . You can share your vacant warehouse space, use it for those in need, and generate income",
         "language": "Python",
-        "stars": 4507,
-        "forks": 1190,
+        "stars": 4508,
+        "forks": 1191,
         "delta_stars": 1,
         "category": "항공·물류",
         "url": "https://github.com/GreaterWMS/GreaterWMS",
@@ -5531,6 +5764,32 @@
         ],
         "is_new": false,
         "rank_change": 0,
+        "weekly_commits": [
+          {
+            "week": "11-22",
+            "commits": 0
+          },
+          {
+            "week": "11-29",
+            "commits": 0
+          },
+          {
+            "week": "12-06",
+            "commits": 0
+          },
+          {
+            "week": "12-13",
+            "commits": 0
+          },
+          {
+            "week": "12-20",
+            "commits": 1
+          },
+          {
+            "week": "12-27",
+            "commits": 0
+          }
+        ],
         "history": [
           {
             "date": "2026-12-17",
@@ -5596,6 +5855,11 @@
             "date": "2026-12-29",
             "stars": 4507,
             "delta": 1
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 4508,
+            "delta": 1
           }
         ],
         "starred": false,
@@ -5608,9 +5872,9 @@
         "owner": "LetsFG",
         "description": "LetsFG | Book the best flights or hotels from Claude, ChatGPT or any AI agent. Don't book before checking here: same hotels often 20% cheaper, every airline in the world, real trip costs. Then we book it for you. MCP server + Developer API.",
         "language": "Python",
-        "stars": 2356,
+        "stars": 2357,
         "forks": 162,
-        "delta_stars": 2,
+        "delta_stars": 1,
         "category": "항공·물류",
         "url": "https://github.com/LetsFG/LetsFG",
         "topics": [
@@ -5713,6 +5977,11 @@
             "date": "2026-12-29",
             "stars": 2356,
             "delta": 2
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 2357,
+            "delta": 1
           }
         ],
         "starred": false,
@@ -5726,8 +5995,8 @@
         "description": "Vehicle Routing Open-source Optimization Machine",
         "language": "C++",
         "stars": 1965,
-        "forks": 471,
-        "delta_stars": 1,
+        "forks": 472,
+        "delta_stars": 0,
         "category": "항공·물류",
         "url": "https://github.com/VROOM-Project/vroom",
         "topics": [
@@ -5830,6 +6099,11 @@
             "date": "2026-12-29",
             "stars": 1965,
             "delta": 1
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 1965,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -5947,6 +6221,11 @@
             "date": "2026-12-29",
             "stars": 1878,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 1878,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -5959,9 +6238,9 @@
         "owner": "johanohly",
         "description": "A modern, open-source personal flight tracking system",
         "language": "TypeScript",
-        "stars": 1806,
-        "forks": 124,
-        "delta_stars": 5,
+        "stars": 1809,
+        "forks": 123,
+        "delta_stars": 3,
         "category": "항공·물류",
         "url": "https://github.com/johanohly/AirTrail",
         "topics": [],
@@ -6058,6 +6337,11 @@
             "date": "2026-12-29",
             "stars": 1806,
             "delta": 5
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 1809,
+            "delta": 3
           }
         ],
         "starred": false,
@@ -6078,32 +6362,6 @@
         "topics": [],
         "is_new": false,
         "rank_change": 0,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 21
-          },
-          {
-            "week": "11-29",
-            "commits": 8
-          },
-          {
-            "week": "12-06",
-            "commits": 0
-          },
-          {
-            "week": "12-13",
-            "commits": 0
-          },
-          {
-            "week": "12-20",
-            "commits": 0
-          },
-          {
-            "week": "12-27",
-            "commits": 0
-          }
-        ],
         "history": [
           {
             "date": "2026-12-17",
@@ -6167,6 +6425,11 @@
           },
           {
             "date": "2026-12-29",
+            "stars": 1693,
+            "delta": 0
+          },
+          {
+            "date": "2026-12-30",
             "stars": 1693,
             "delta": 0
           }
@@ -6286,6 +6549,11 @@
             "date": "2026-12-29",
             "stars": 1456,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 1456,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -6312,32 +6580,6 @@
         ],
         "is_new": false,
         "rank_change": 0,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 8
-          },
-          {
-            "week": "11-29",
-            "commits": 11
-          },
-          {
-            "week": "12-06",
-            "commits": 17
-          },
-          {
-            "week": "12-13",
-            "commits": 0
-          },
-          {
-            "week": "12-20",
-            "commits": 0
-          },
-          {
-            "week": "12-27",
-            "commits": 0
-          }
-        ],
         "history": [
           {
             "date": "2026-12-17",
@@ -6403,6 +6645,11 @@
             "date": "2026-12-29",
             "stars": 1050,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 1050,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -6411,13 +6658,44 @@
       },
       {
         "rank": 10,
+        "repo_name": "ronanguilloux/IsoCodes",
+        "owner": "ronanguilloux",
+        "description": "PHP library to validate 60+ standard codes: finance (IBAN, BIC, ISIN), retail and logistics (GS1, GTIN, EAN, SSCC), publishing (ISBN, ISSN), national IDs and tax numbers, phone numbers and zip codes.",
+        "language": "PHP",
+        "stars": 802,
+        "forks": 80,
+        "delta_stars": 0,
+        "category": "항공·물류",
+        "url": "https://github.com/ronanguilloux/IsoCodes",
+        "topics": [
+          "administrations",
+          "gs1",
+          "gtin",
+          "international-finance",
+          "isocodes"
+        ],
+        "is_new": true,
+        "rank_change": 0,
+        "history": [
+          {
+            "date": "2026-12-30",
+            "stars": 802,
+            "delta": 0
+          }
+        ],
+        "starred": false,
+        "use_tag": "",
+        "memo": ""
+      },
+      {
+        "rank": 11,
         "repo_name": "PyVRP/PyVRP",
         "owner": "PyVRP",
         "description": "Open-source, state-of-the-art vehicle routing problem solver in an easy-to-use Python package.",
         "language": "Python",
         "stars": 757,
-        "forks": 172,
-        "delta_stars": 1,
+        "forks": 173,
+        "delta_stars": 0,
         "category": "항공·물류",
         "url": "https://github.com/PyVRP/PyVRP",
         "topics": [
@@ -6428,33 +6706,7 @@
           "optimization"
         ],
         "is_new": false,
-        "rank_change": 0,
-        "weekly_commits": [
-          {
-            "week": "11-22",
-            "commits": 1
-          },
-          {
-            "week": "11-29",
-            "commits": 5
-          },
-          {
-            "week": "12-06",
-            "commits": 3
-          },
-          {
-            "week": "12-13",
-            "commits": 0
-          },
-          {
-            "week": "12-20",
-            "commits": 1
-          },
-          {
-            "week": "12-27",
-            "commits": 1
-          }
-        ],
+        "rank_change": -1,
         "history": [
           {
             "date": "2026-12-17",
@@ -6520,57 +6772,11 @@
             "date": "2026-12-29",
             "stars": 757,
             "delta": 1
-          }
-        ],
-        "starred": false,
-        "use_tag": "",
-        "memo": ""
-      },
-      {
-        "rank": 11,
-        "repo_name": "LawrenceSidorov249/rockwell-arena",
-        "owner": "LawrenceSidorov249",
-        "description": "Rockwell Arena; discrete-event simulation software for Windows desktop; process modelling, 3D animation and throughput analysis. Manufacturing and logistics operations teams.",
-        "language": "Rust",
-        "stars": 662,
-        "forks": 0,
-        "delta_stars": 42,
-        "category": "항공·물류",
-        "url": "https://github.com/LawrenceSidorov249/rockwell-arena",
-        "topics": [
-          "arena",
-          "portable",
-          "rockwell-arena",
-          "rockwell-arena-2026",
-          "rockwell-arena-cad"
-        ],
-        "is_new": false,
-        "rank_change": 1,
-        "history": [
+          },
           {
-            "date": "2026-12-25",
-            "stars": 363,
+            "date": "2026-12-30",
+            "stars": 757,
             "delta": 0
-          },
-          {
-            "date": "2026-12-26",
-            "stars": 401,
-            "delta": 38
-          },
-          {
-            "date": "2026-12-27",
-            "stars": 518,
-            "delta": 117
-          },
-          {
-            "date": "2026-12-28",
-            "stars": 620,
-            "delta": 102
-          },
-          {
-            "date": "2026-12-29",
-            "stars": 662,
-            "delta": 42
           }
         ],
         "starred": false,
@@ -6583,9 +6789,9 @@
         "owner": "asdfghj1237890",
         "description": "Trilingual 3D visualization of Macau's public transit and aviation — LRT, buses, ferries, and MFM airport flights with schedule-driven simulation",
         "language": "TypeScript",
-        "stars": 646,
+        "stars": 647,
         "forks": 79,
-        "delta_stars": 0,
+        "delta_stars": 1,
         "category": "항공·물류",
         "url": "https://github.com/asdfghj1237890/mini-macau",
         "topics": [
@@ -6596,7 +6802,7 @@
           "i18n"
         ],
         "is_new": false,
-        "rank_change": -1,
+        "rank_change": 0,
         "history": [
           {
             "date": "2026-12-17",
@@ -6662,6 +6868,11 @@
             "date": "2026-12-29",
             "stars": 646,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 647,
+            "delta": 1
           }
         ],
         "starred": false,
@@ -6674,9 +6885,9 @@
         "owner": "coopcycle",
         "description": "Logistics & marketplace platform. Only for worker-owned business.",
         "language": "PHP",
-        "stars": 609,
+        "stars": 610,
         "forks": 146,
-        "delta_stars": 0,
+        "delta_stars": 1,
         "category": "항공·물류",
         "url": "https://github.com/coopcycle/coopcycle-web",
         "topics": [
@@ -6753,6 +6964,11 @@
             "date": "2026-12-29",
             "stars": 609,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 610,
+            "delta": 1
           }
         ],
         "starred": false,
@@ -6766,7 +6982,7 @@
         "description": "Odoo Warehouse Management Addons",
         "language": "Python",
         "stars": 426,
-        "forks": 880,
+        "forks": 881,
         "delta_stars": 0,
         "category": "항공·물류",
         "url": "https://github.com/OCA/stock-logistics-warehouse",
@@ -6841,6 +7057,11 @@
           },
           {
             "date": "2026-12-29",
+            "stars": 426,
+            "delta": 0
+          },
+          {
+            "date": "2026-12-30",
             "stars": 426,
             "delta": 0
           }
@@ -6934,6 +7155,11 @@
             "date": "2026-12-29",
             "stars": 415,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 415,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -7025,6 +7251,11 @@
             "date": "2026-12-29",
             "stars": 358,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 358,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -7110,6 +7341,11 @@
             "date": "2026-12-29",
             "stars": 339,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 339,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -7123,7 +7359,7 @@
         "description": "Odoo Stock, Workflow and Organization",
         "language": "HTML",
         "stars": 307,
-        "forks": 851,
+        "forks": 852,
         "delta_stars": 0,
         "category": "항공·물류",
         "url": "https://github.com/OCA/stock-logistics-workflow",
@@ -7200,6 +7436,11 @@
             "date": "2026-12-29",
             "stars": 307,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 307,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -7212,7 +7453,7 @@
         "owner": "mrjackwills",
         "description": "public api for aircraft, airlines, & flightroutes",
         "language": "Rust",
-        "stars": 290,
+        "stars": 291,
         "forks": 13,
         "delta_stars": 1,
         "category": "항공·물류",
@@ -7290,6 +7531,11 @@
           {
             "date": "2026-12-29",
             "stars": 290,
+            "delta": 1
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 291,
             "delta": 1
           }
         ],
@@ -7382,6 +7628,11 @@
             "date": "2026-12-29",
             "stars": 280,
             "delta": 0
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 280,
+            "delta": 0
           }
         ],
         "starred": false,
@@ -7396,9 +7647,9 @@
         "owner": "stablyai",
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 220666,
+        "stars": 223344,
         "forks": 0,
-        "delta_stars": 18464,
+        "delta_stars": 18635,
         "category": "에이전트",
         "url": "https://github.com/stablyai/orca",
         "topics": [],
@@ -7427,7 +7678,7 @@
           },
           {
             "week": "12-27",
-            "commits": 4611
+            "commits": 7206
           }
         ],
         "history": [
@@ -7490,6 +7741,11 @@
             "date": "2026-12-29",
             "stars": 220666,
             "delta": 18464
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 223344,
+            "delta": 18635
           }
         ],
         "starred": false,
@@ -7502,9 +7758,9 @@
         "owner": "heygen-com",
         "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stars": 115774,
-        "forks": 11165,
-        "delta_stars": 718,
+        "stars": 116418,
+        "forks": 11278,
+        "delta_stars": 644,
         "category": "에이전트",
         "url": "https://github.com/heygen-com/hyperframes",
         "topics": [
@@ -7519,27 +7775,27 @@
         "weekly_commits": [
           {
             "week": "11-22",
-            "commits": 525
+            "commits": 577
           },
           {
             "week": "11-29",
-            "commits": 333
+            "commits": 414
           },
           {
             "week": "12-06",
-            "commits": 496
+            "commits": 573
           },
           {
             "week": "12-13",
-            "commits": 333
+            "commits": 395
           },
           {
             "week": "12-20",
-            "commits": 420
+            "commits": 485
           },
           {
             "week": "12-27",
-            "commits": 119
+            "commits": 207
           }
         ],
         "history": [
@@ -7602,6 +7858,11 @@
             "date": "2026-12-29",
             "stars": 115774,
             "delta": 718
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 116418,
+            "delta": 644
           }
         ],
         "starred": false,
@@ -7614,9 +7875,9 @@
         "owner": "meta",
         "description": "An open source design system that's fully customizable and agent ready",
         "language": "TypeScript",
-        "stars": 38173,
-        "forks": 2901,
-        "delta_stars": 99,
+        "stars": 38256,
+        "forks": 2917,
+        "delta_stars": 83,
         "category": "에이전트",
         "url": "https://github.com/meta/astryx",
         "topics": [],
@@ -7645,7 +7906,7 @@
           },
           {
             "week": "12-27",
-            "commits": 58
+            "commits": 60
           }
         ],
         "history": [
@@ -7708,6 +7969,11 @@
             "date": "2026-12-29",
             "stars": 38173,
             "delta": 99
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 38256,
+            "delta": 83
           }
         ],
         "starred": false,
@@ -7720,8 +7986,8 @@
         "owner": "facebookresearch",
         "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
         "language": "Jupyter Notebook",
-        "stars": 1861,
-        "forks": 263,
+        "stars": 1871,
+        "forks": 264,
         "delta_stars": 10,
         "category": "LLM·RAG",
         "url": "https://github.com/facebookresearch/universal-brain",
@@ -7814,6 +8080,11 @@
             "date": "2026-12-29",
             "stars": 1861,
             "delta": 10
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 1871,
+            "delta": 10
           }
         ],
         "starred": false,
@@ -7826,9 +8097,9 @@
         "owner": "facebookresearch",
         "description": "LoopMap: Structure-from-Motion by Looping a Feedforward Transformer",
         "language": "Python",
-        "stars": 890,
+        "stars": 900,
         "forks": 51,
-        "delta_stars": 11,
+        "delta_stars": 10,
         "category": "교육·로드맵",
         "url": "https://github.com/facebookresearch/loopmap",
         "topics": [],
@@ -7857,7 +8128,7 @@
           },
           {
             "week": "12-27",
-            "commits": 0
+            "commits": 6
           }
         ],
         "history": [
@@ -7920,6 +8191,11 @@
             "date": "2026-12-29",
             "stars": 890,
             "delta": 11
+          },
+          {
+            "date": "2026-12-30",
+            "stars": 900,
+            "delta": 10
           }
         ],
         "starred": false,
