@@ -21,7 +21,13 @@ CATEGORY_RULES = [
 
 NSFW_KEYWORDS = [
     "hentai", "porn", "nsfw", "nude", "xxx", "erotic", "onlyfans",
-    "adult-only", "sex-cam", "jav", "av-idol", "gambling", "casino",
+    "adult-only", "sex-cam",
+    # "jav" must be a standalone token: a raw substring check also matched "java"/"javascript"
+    # and wrongly dropped normal JS/Java repos (microsoft/playwright, puppeteer/puppeteer,
+    # freeCodeCamp, storybook, immich, ...). Brand stems below still catch the old substring hits.
+    re.compile(r"(?<![a-z])jav(?![a-z])"),
+    "javhd", "javbus", "javlibrary", "javdb", "javmost", "javfree", "javtube",
+    "av-idol", "gambling", "casino",
     "keygen", "crack-tool", "pirate-bay", "色情", "成人", "av女优",
 ]
 
@@ -45,7 +51,7 @@ def gh_headers(extra=None):
 
 def is_nsfw_repo(name, desc, topics):
     text = f"{name} {desc} {' '.join(topics or [])}".lower()
-    return any(kw in text for kw in NSFW_KEYWORDS)
+    return any((kw.search(text) if hasattr(kw, "search") else kw in text) for kw in NSFW_KEYWORDS)
 
 
 def classify_repo(name, desc, topics):
